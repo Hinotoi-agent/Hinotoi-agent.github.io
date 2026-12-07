@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:26:18Z",
+  "updated_at": "2026-12-07T21:54:26Z",
   "location_filter": "Singapore / Remote-Singapore / APAC remote eligible",
   "salary_target": "S$11k+/month onwards target (S$132k+/year equivalent); clear listed ranges starting below target are filtered out.",
   "minimum_monthly_compensation_sgd": 11000,
@@ -16,267 +16,268 @@
   ],
   "source_note": "Weekly category-diverse top-20 public ATS/feed scan for Singapore and Singapore-eligible remote cybersecurity roles. Ranking uses broad, privacy-safe CV-fit signals: cybersecurity management, offensive security leadership, VAPT/adversary emulation, incident response and forensics, threat hunting/intelligence, security architecture and assurance, AI security engineering, vulnerability research/CVEs, Cyber Range delivery, Azure/cloud/DevSecOps, and application/product security. Salary confidence is shown per role; verify current availability and compensation before applying.",
   "stats": {
-    "candidates_scored": 21,
-    "published_count": 16,
-    "alert_count": 5,
+    "candidates_scored": 24,
+    "published_count": 20,
+    "alert_count": 6,
     "removed_since_last_refresh": 20,
     "status_counts": {
-      "New": 3,
-      "Still open": 18
+      "New": 8,
+      "Still open": 16
     },
     "source_counts": {
-      "MyCareersFuture": 14,
+      "MyCareersFuture": 17,
       "Greenhouse": 7
     },
     "category_counts": {
-      "Best AI-enabled cybersecurity role": 1,
-      "Best vulnerability-research role": 4,
-      "Best incident-response/DFIR role": 1,
-      "Best threat-detection/intelligence role": 1,
-      "Best cybersecurity leadership role": 17,
-      "Best offensive/pentest role": 2,
-      "Best AI-security role": 1,
+      "Best AI-security role": 2,
+      "Best AI-enabled cybersecurity role": 2,
+      "Best incident-response/DFIR role": 2,
+      "Best threat-detection/intelligence role": 2,
+      "Best cybersecurity leadership role": 22,
       "Best product/AppSec role": 6,
-      "Best security architecture/assurance role": 4,
-      "Best cloud/platform/DevSecOps role": 3
+      "Best security architecture/assurance role": 3,
+      "Best vulnerability-research role": 3,
+      "Best cloud/platform/DevSecOps role": 2,
+      "Best offensive/pentest role": 1
     }
   },
   "source_health": [
     {
       "source": "Greenhouse/Anthropic",
       "status": "ok",
-      "count": 1,
-      "seconds": 2.35
+      "count": 0,
+      "seconds": 2.52
     },
     {
       "source": "Greenhouse/Chainguard",
       "status": "ok",
       "count": 0,
-      "seconds": 0.26
+      "seconds": 0.39
     },
     {
       "source": "Greenhouse/Cloudflare",
       "status": "ok",
       "count": 0,
-      "seconds": 0.98
+      "seconds": 1.37
     },
     {
       "source": "Greenhouse/Datadog",
       "status": "ok",
       "count": 0,
-      "seconds": 2.88
+      "seconds": 1.69
     },
     {
       "source": "Greenhouse/Databricks",
       "status": "ok",
       "count": 1,
-      "seconds": 0.76
+      "seconds": 0.92
     },
     {
       "source": "Greenhouse/Elastic",
       "status": "ok",
-      "count": 0,
-      "seconds": 1.46
+      "count": 1,
+      "seconds": 1.58
     },
     {
       "source": "Greenhouse/Google DeepMind",
       "status": "error",
       "count": 0,
       "error": "HTTP Error 404: Not Found",
-      "seconds": 0.16
+      "seconds": 0.25
     },
     {
       "source": "Greenhouse/MongoDB",
       "status": "ok",
       "count": 0,
-      "seconds": 1.22
+      "seconds": 0.59
     },
     {
       "source": "Greenhouse/OKX",
       "status": "ok",
       "count": 6,
-      "seconds": 1.84
+      "seconds": 1.76
     },
     {
       "source": "Greenhouse/Stripe",
       "status": "ok",
       "count": 0,
-      "seconds": 1.42
+      "seconds": 1.77
     },
     {
       "source": "Greenhouse/Wiz",
       "status": "ok",
       "count": 0,
-      "seconds": 0.39
+      "seconds": 0.37
     },
     {
       "source": "Greenhouse/Zscaler",
       "status": "ok",
       "count": 0,
-      "seconds": 1.73
+      "seconds": 1.98
     },
     {
       "source": "Greenhouse/Scale AI",
       "status": "ok",
       "count": 0,
-      "seconds": 0.74
+      "seconds": 0.76
     },
     {
       "source": "Greenhouse/GitLab",
       "status": "ok",
       "count": 0,
-      "seconds": 1.32
+      "seconds": 1.25
     },
     {
       "source": "Lever/Mistral AI",
       "status": "error",
       "count": 0,
       "error": "HTTP Error 404: Not Found",
-      "seconds": 0.09
+      "seconds": 2.83
     },
     {
       "source": "Lever/Palantir",
       "status": "ok",
       "count": 0,
-      "seconds": 0.84
+      "seconds": 1.25
     },
     {
       "source": "Ashby/OpenAI",
       "status": "ok",
       "count": 2,
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "source": "Ashby/Cursor",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "seconds": 0.53
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.13
     },
     {
       "source": "Ashby/HackerOne",
       "status": "ok",
       "count": 0,
-      "seconds": 0.4
+      "seconds": 0.42
     },
     {
       "source": "Ashby/Harvey",
       "status": "ok",
       "count": 0,
-      "seconds": 1.02
+      "seconds": 1.1
     },
     {
       "source": "Ashby/LangChain",
       "status": "ok",
       "count": 0,
-      "seconds": 0.54
+      "seconds": 0.2
     },
     {
       "source": "Ashby/Linear",
       "status": "ok",
       "count": 0,
-      "seconds": 0.38
+      "seconds": 0.11
     },
     {
       "source": "Ashby/Perplexity",
       "status": "ok",
       "count": 0,
-      "seconds": 0.54
+      "seconds": 0.27
     },
     {
       "source": "Ashby/Replit",
       "status": "ok",
       "count": 0,
-      "seconds": 0.35
+      "seconds": 0.44
     },
     {
       "source": "Ashby/Modal",
       "status": "ok",
       "count": 0,
-      "seconds": 0.2
+      "seconds": 0.43
     },
     {
       "source": "Remotive/AI security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.15
+      "seconds": 0.4
     },
     {
       "source": "Remotive/AI security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.12
+      "seconds": 0.39
     },
     {
       "source": "Remotive/AI security engineer Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.19
+      "seconds": 0.37
     },
     {
       "source": "Remotive/LLM security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.28
+      "seconds": 0.22
     },
     {
       "source": "Remotive/agent security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.14
+      "seconds": 0.19
     },
     {
       "source": "Remotive/AI red team Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.14
+      "seconds": 0.2
     },
     {
       "source": "Remotive/AI safety security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.28
+      "seconds": 0.21
     },
     {
       "source": "Remotive/machine learning security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.37
+      "seconds": 0.14
     },
     {
       "source": "Remotive/AI secure code review Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.3
+      "seconds": 0.17
     },
     {
       "source": "Remotive/AI vulnerability research Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.3
+      "seconds": 0.19
     },
     {
       "source": "Remotive/RAG security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.29
+      "seconds": 0.1
     },
     {
       "source": "Remotive/prompt injection Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.21
+      "seconds": 0.06
     },
     {
       "source": "Remotive/DevSecOps AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.15
+      "seconds": 0.1
     },
     {
       "source": "Remotive/cloud security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.12
+      "seconds": 0.2
     },
     {
       "source": "Remotive/application security AI Singapore",
@@ -288,7 +289,7 @@
       "source": "Remotive/application security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.12
     },
     {
       "source": "Remotive/appsec manager Singapore",
@@ -300,229 +301,229 @@
       "source": "Remotive/application security lead Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.24
     },
     {
       "source": "Remotive/software security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.17
     },
     {
       "source": "Remotive/product security AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.17
     },
     {
       "source": "Remotive/product security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.2
     },
     {
       "source": "Remotive/penetration testing Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.2
     },
     {
       "source": "Remotive/penetration tester Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.09
+      "seconds": 0.07
     },
     {
       "source": "Remotive/red team Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.19
     },
     {
       "source": "Remotive/offensive security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.11
     },
     {
       "source": "Remotive/vulnerability research Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.09
+      "seconds": 0.12
     },
     {
       "source": "Remotive/security engineer machine learning Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.05
+      "seconds": 0.08
     },
     {
       "source": "Remotive/trust safety security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.08
     },
     {
       "source": "Remotive/AI security bank Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.1
+      "seconds": 0.07
     },
     {
       "source": "Remotive/AI governance cyber Singapore bank",
       "status": "ok",
       "count": 0,
-      "seconds": 0.09
+      "seconds": 0.13
     },
     {
       "source": "Remotive/model risk cyber security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.2
     },
     {
       "source": "Remotive/LLM security financial services Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.12
     },
     {
       "source": "Remotive/cyber AI risk Singapore insurance",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.12
     },
     {
       "source": "Remotive/sovereign wealth cyber security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.09
     },
     {
       "source": "Remotive/GIC cyber security AI",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.09
     },
     {
       "source": "Remotive/Temasek cyber security AI",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.13
     },
     {
       "source": "Remotive/MAS AI cyber security",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.2
     },
     {
       "source": "Remotive/AI for cybersecurity Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.13
     },
     {
       "source": "Remotive/AI cybersecurity automation Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.07
     },
     {
       "source": "Remotive/AI security operations Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.09
     },
     {
       "source": "Remotive/AI threat detection Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.18
     },
     {
       "source": "Remotive/AI incident response Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.09
+      "seconds": 0.07
     },
     {
       "source": "Remotive/AI vulnerability management Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.13
     },
     {
       "source": "Remotive/machine learning cybersecurity Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.12
     },
     {
       "source": "Remotive/security analytics AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.17
     },
     {
       "source": "Remotive/cybersecurity data scientist Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.12
     },
     {
       "source": "Remotive/cybersecurity manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.17
     },
     {
       "source": "Remotive/offensive security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.19
     },
     {
       "source": "Remotive/penetration testing manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.11
     },
     {
       "source": "Remotive/red team manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.13
     },
     {
       "source": "Remotive/security architect Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.17
     },
     {
       "source": "Remotive/security architecture Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.07
     },
     {
       "source": "Remotive/security engineering manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.13
     },
     {
       "source": "Remotive/application security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.16
     },
     {
       "source": "Remotive/product security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.18
     },
     {
       "source": "Remotive/cloud security Singapore",
@@ -534,193 +535,193 @@
       "source": "Remotive/DevSecOps Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 1.11
+      "seconds": 0.14
     },
     {
       "source": "Remotive/vulnerability management Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.17
     },
     {
       "source": "Remotive/incident response manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.09
+      "seconds": 0.07
     },
     {
       "source": "Remotive/digital forensics Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.17
     },
     {
       "source": "Remotive/DFIR Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.09
+      "seconds": 0.1
     },
     {
       "source": "Remotive/threat hunting Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.05
+      "seconds": 0.2
     },
     {
       "source": "Remotive/threat intelligence Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.2
     },
     {
       "source": "Remotive/detection engineering Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.05
+      "seconds": 0.14
     },
     {
       "source": "Remotive/purple team Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.05
+      "seconds": 0.19
     },
     {
       "source": "Remotive/adversary emulation Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.13
     },
     {
       "source": "Remotive/security assurance Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.17
     },
     {
       "source": "Remotive/security control assessment Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.06
+      "seconds": 0.12
     },
     {
       "source": "Remotive/cyber range Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.13
     },
     {
       "source": "Remotive/security program manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.08
+      "seconds": 0.06
     },
     {
       "source": "Remotive/secure SDLC Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 0.07
+      "seconds": 0.11
     },
     {
       "source": "RemoteOK",
       "status": "ok",
       "count": 0,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     {
       "source": "MyCareersFuture/AI security Singapore",
       "status": "ok",
-      "count": 0,
-      "seconds": 4.41
+      "count": 1,
+      "seconds": 4.84
     },
     {
       "source": "MyCareersFuture/AI security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.6
+      "seconds": 4.76
     },
     {
       "source": "MyCareersFuture/AI security engineer Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.53
+      "seconds": 4.79
     },
     {
       "source": "MyCareersFuture/LLM security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.38
+      "seconds": 4.34
     },
     {
       "source": "MyCareersFuture/agent security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.47
+      "seconds": 4.44
     },
     {
       "source": "MyCareersFuture/AI red team Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.54
+      "seconds": 4.75
     },
     {
       "source": "MyCareersFuture/AI safety security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.44
+      "seconds": 4.51
     },
     {
       "source": "MyCareersFuture/machine learning security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.57
+      "seconds": 4.48
     },
     {
       "source": "MyCareersFuture/AI secure code review Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.51
+      "seconds": 4.56
     },
     {
       "source": "MyCareersFuture/AI vulnerability research Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.19
+      "seconds": 4.41
     },
     {
       "source": "MyCareersFuture/RAG security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.41
+      "seconds": 4.47
     },
     {
       "source": "MyCareersFuture/prompt injection Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.64
+      "seconds": 4.75
     },
     {
       "source": "MyCareersFuture/DevSecOps AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.1
+      "seconds": 4.64
     },
     {
       "source": "MyCareersFuture/cloud security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.55
+      "seconds": 4.82
     },
     {
       "source": "MyCareersFuture/application security AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.8
+      "seconds": 4.95
     },
     {
       "source": "MyCareersFuture/application security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.64
+      "seconds": 4.98
     },
     {
       "source": "MyCareersFuture/appsec manager Singapore",
@@ -732,145 +733,145 @@
       "source": "MyCareersFuture/application security lead Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.8
+      "seconds": 4.75
     },
     {
       "source": "MyCareersFuture/software security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.66
+      "seconds": 4.88
     },
     {
       "source": "MyCareersFuture/product security AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.62
+      "seconds": 4.77
     },
     {
       "source": "MyCareersFuture/product security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.89
+      "seconds": 5.06
     },
     {
       "source": "MyCareersFuture/penetration testing Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.51
+      "seconds": 4.41
     },
     {
       "source": "MyCareersFuture/penetration tester Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.09
+      "seconds": 4.24
     },
     {
       "source": "MyCareersFuture/red team Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.54
+      "seconds": 4.51
     },
     {
       "source": "MyCareersFuture/offensive security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.31
+      "seconds": 4.39
     },
     {
       "source": "MyCareersFuture/vulnerability research Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.27
+      "seconds": 4.48
     },
     {
       "source": "MyCareersFuture/security engineer machine learning Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.63
+      "seconds": 4.82
     },
     {
       "source": "MyCareersFuture/trust safety security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.54
+      "seconds": 4.72
     },
     {
       "source": "MyCareersFuture/AI security bank Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.37
+      "seconds": 4.63
     },
     {
       "source": "MyCareersFuture/AI governance cyber Singapore bank",
       "status": "ok",
       "count": 0,
-      "seconds": 4.38
+      "seconds": 4.49
     },
     {
       "source": "MyCareersFuture/model risk cyber security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.38
+      "seconds": 4.28
     },
     {
       "source": "MyCareersFuture/LLM security financial services Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.34
+      "seconds": 4.53
     },
     {
       "source": "MyCareersFuture/cyber AI risk Singapore insurance",
       "status": "ok",
       "count": 0,
-      "seconds": 4.34
+      "seconds": 4.23
     },
     {
       "source": "MyCareersFuture/sovereign wealth cyber security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.3
+      "seconds": 4.19
     },
     {
       "source": "MyCareersFuture/GIC cyber security AI",
       "status": "ok",
       "count": 0,
-      "seconds": 4.1
+      "seconds": 4.3
     },
     {
       "source": "MyCareersFuture/Temasek cyber security AI",
       "status": "ok",
       "count": 0,
-      "seconds": 4.14
+      "seconds": 4.38
     },
     {
       "source": "MyCareersFuture/MAS AI cyber security",
       "status": "ok",
       "count": 0,
-      "seconds": 4.15
+      "seconds": 4.32
     },
     {
       "source": "MyCareersFuture/AI for cybersecurity Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.2
+      "seconds": 4.52
     },
     {
       "source": "MyCareersFuture/AI cybersecurity automation Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.28
+      "seconds": 4.55
     },
     {
       "source": "MyCareersFuture/AI security operations Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.51
+      "seconds": 4.7
     },
     {
       "source": "MyCareersFuture/AI threat detection Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.19
+      "seconds": 4.38
     },
     {
       "source": "MyCareersFuture/AI incident response Singapore",
@@ -882,157 +883,157 @@
       "source": "MyCareersFuture/AI vulnerability management Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.56
+      "seconds": 4.68
     },
     {
       "source": "MyCareersFuture/machine learning cybersecurity Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.65
+      "seconds": 4.57
     },
     {
       "source": "MyCareersFuture/security analytics AI Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.68
+      "seconds": 4.71
     },
     {
       "source": "MyCareersFuture/cybersecurity data scientist Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.47
+      "seconds": 4.34
     },
     {
       "source": "MyCareersFuture/cybersecurity manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.36
+      "seconds": 4.48
     },
     {
       "source": "MyCareersFuture/offensive security manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.46
+      "seconds": 4.62
     },
     {
       "source": "MyCareersFuture/penetration testing manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.37
+      "seconds": 4.42
     },
     {
       "source": "MyCareersFuture/red team manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.59
+      "seconds": 4.6
     },
     {
       "source": "MyCareersFuture/security architect Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.53
+      "seconds": 4.73
     },
     {
       "source": "MyCareersFuture/security architecture Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.64
+      "seconds": 4.87
     },
     {
       "source": "MyCareersFuture/security engineering manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.87
+      "seconds": 5.11
     },
     {
       "source": "MyCareersFuture/application security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.61
+      "seconds": 4.6
     },
     {
       "source": "MyCareersFuture/product security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.63
+      "seconds": 4.74
     },
     {
       "source": "MyCareersFuture/cloud security Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.31
+      "seconds": 4.37
     },
     {
       "source": "MyCareersFuture/DevSecOps Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.39
+      "seconds": 4.24
     },
     {
       "source": "MyCareersFuture/vulnerability management Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.48
+      "seconds": 4.44
     },
     {
       "source": "MyCareersFuture/incident response manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.53
+      "seconds": 4.51
     },
     {
       "source": "MyCareersFuture/digital forensics Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.56
+      "seconds": 4.44
     },
     {
       "source": "MyCareersFuture/DFIR Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.37
+      "seconds": 4.15
     },
     {
       "source": "MyCareersFuture/threat hunting Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.41
+      "seconds": 4.44
     },
     {
       "source": "MyCareersFuture/threat intelligence Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 3.96
+      "seconds": 4.47
     },
     {
       "source": "MyCareersFuture/detection engineering Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.61
+      "seconds": 4.57
     },
     {
       "source": "MyCareersFuture/purple team Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.64
+      "seconds": 4.63
     },
     {
       "source": "MyCareersFuture/adversary emulation Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.17
+      "seconds": 4.26
     },
     {
       "source": "MyCareersFuture/security assurance Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.55
+      "seconds": 4.56
     },
     {
       "source": "MyCareersFuture/security control assessment Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.63
+      "seconds": 4.69
     },
     {
       "source": "MyCareersFuture/cyber range Singapore",
@@ -1044,238 +1045,465 @@
       "source": "MyCareersFuture/security program manager Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.79
+      "seconds": 4.95
     },
     {
       "source": "MyCareersFuture/secure SDLC Singapore",
       "status": "ok",
       "count": 0,
-      "seconds": 4.48
+      "seconds": 4.63
     },
     {
       "source": "MyCareersFuture/cyber security AI",
       "status": "ok",
       "count": 0,
-      "seconds": 4.12
+      "seconds": 4.25
     },
     {
       "source": "MyCareersFuture/AI security engineer",
       "status": "ok",
       "count": 0,
-      "seconds": 4.7
+      "seconds": 4.73
     },
     {
       "source": "MyCareersFuture/AI security manager",
       "status": "ok",
       "count": 1,
-      "seconds": 4.57
+      "seconds": 4.63
     },
     {
       "source": "MyCareersFuture/secure code review",
       "status": "ok",
-      "count": 2,
-      "seconds": 4.76
+      "count": 1,
+      "seconds": 4.67
     },
     {
       "source": "MyCareersFuture/DevSecOps",
       "status": "ok",
       "count": 1,
-      "seconds": 5.18
+      "seconds": 5.02
     },
     {
       "source": "MyCareersFuture/cloud security manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.36
+      "seconds": 4.43
     },
     {
       "source": "MyCareersFuture/cyber range",
       "status": "ok",
       "count": 0,
-      "seconds": 4.67
+      "seconds": 4.35
     },
     {
       "source": "MyCareersFuture/application security",
       "status": "ok",
       "count": 3,
-      "seconds": 5.77
+      "seconds": 6.01
     },
     {
       "source": "MyCareersFuture/application security manager",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "seconds": 4.77
     },
     {
       "source": "MyCareersFuture/appsec manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.23
+      "seconds": 4.16
     },
     {
       "source": "MyCareersFuture/application security lead",
       "status": "ok",
       "count": 0,
-      "seconds": 4.87
+      "seconds": 4.98
     },
     {
       "source": "MyCareersFuture/software security manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.61
+      "seconds": 4.72
     },
     {
       "source": "MyCareersFuture/product security",
       "status": "ok",
       "count": 0,
-      "seconds": 5.22
+      "seconds": 5.56
     },
     {
       "source": "MyCareersFuture/product security manager",
       "status": "ok",
       "count": 0,
-      "seconds": 5.18
+      "seconds": 5.28
     },
     {
       "source": "MyCareersFuture/penetration testing",
       "status": "ok",
-      "count": 2,
-      "seconds": 4.8
+      "count": 0,
+      "seconds": 5.19
     },
     {
       "source": "MyCareersFuture/penetration tester",
       "status": "ok",
-      "count": 1,
-      "seconds": 4.71
+      "count": 0,
+      "seconds": 4.95
     },
     {
       "source": "MyCareersFuture/red team",
       "status": "ok",
-      "count": 1,
-      "seconds": 5.47
+      "count": 2,
+      "seconds": 5.24
     },
     {
       "source": "MyCareersFuture/offensive security",
       "status": "ok",
       "count": 2,
-      "seconds": 5.04
+      "seconds": 5.2
     },
     {
       "source": "MyCareersFuture/vulnerability research",
       "status": "ok",
       "count": 0,
-      "seconds": 4.44
+      "seconds": 4.52
     },
     {
       "source": "MyCareersFuture/threat research",
       "status": "ok",
       "count": 0,
-      "seconds": 4.15
+      "seconds": 4.4
     },
     {
       "source": "MyCareersFuture/secure software development",
       "status": "ok",
       "count": 1,
-      "seconds": 5.45
+      "seconds": 5.81
     },
     {
       "source": "MyCareersFuture/cybersecurity manager",
       "status": "ok",
-      "count": 0,
-      "seconds": 5.08
+      "count": 1,
+      "seconds": 5.13
     },
     {
       "source": "MyCareersFuture/offensive security manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.35
+      "seconds": 4.33
     },
     {
       "source": "MyCareersFuture/penetration testing manager",
       "status": "ok",
       "count": 0,
-      "seconds": 3.98
+      "seconds": 4.25
     },
     {
       "source": "MyCareersFuture/red team manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.46
+      "seconds": 4.54
     },
     {
       "source": "MyCareersFuture/security architect",
       "status": "ok",
       "count": 4,
-      "seconds": 6.0
+      "seconds": 6.1
     },
     {
       "source": "MyCareersFuture/security engineering manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.98
+      "seconds": 4.83
     },
     {
       "source": "MyCareersFuture/vulnerability management",
       "status": "ok",
-      "count": 0,
-      "seconds": 5.24
+      "count": 1,
+      "seconds": 5.29
     },
     {
       "source": "MyCareersFuture/incident response manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.29
+      "seconds": 4.32
     },
     {
       "source": "MyCareersFuture/digital forensics",
       "status": "ok",
-      "count": 2,
-      "seconds": 4.97
+      "count": 1,
+      "seconds": 5.22
     },
     {
       "source": "MyCareersFuture/DFIR",
       "status": "ok",
       "count": 1,
-      "seconds": 4.51
+      "seconds": 4.48
     },
     {
       "source": "MyCareersFuture/detection engineering",
       "status": "ok",
-      "count": 5,
-      "seconds": 5.05
+      "count": 3,
+      "seconds": 5.27
     },
     {
       "source": "MyCareersFuture/purple team",
       "status": "ok",
-      "count": 0,
-      "seconds": 5.03
+      "count": 1,
+      "seconds": 4.84
     },
     {
       "source": "MyCareersFuture/adversary emulation",
       "status": "ok",
       "count": 0,
-      "seconds": 4.17
+      "seconds": 4.29
     },
     {
       "source": "MyCareersFuture/security assurance",
       "status": "ok",
       "count": 2,
-      "seconds": 5.37
+      "seconds": 5.05
     },
     {
       "source": "MyCareersFuture/security control assessment",
       "status": "ok",
       "count": 0,
-      "seconds": 4.38
+      "seconds": 4.54
     },
     {
       "source": "MyCareersFuture/security program manager",
       "status": "ok",
       "count": 0,
-      "seconds": 4.56
+      "seconds": 4.68
     }
   ],
   "alerts": [
+    {
+      "title": "Principal Strategic Consultant, AI Security, Mandiant Consulting - Singapore",
+      "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
+      "location": "Singapore · West",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/principal-strategic-consultant-ai-security-mandiant-consulting-singapore-google-asia-pacific-d4b19f74e2b72264e9bec06ab6ee38bc",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-07",
+      "summary": "Product area Part of Google Cloud, Mandiant is a recognized leader in dynamic cyber defense, threat intelligence and incident response services. Mandiant's cybersecurity expertise has earned the trust of security professionals and company executives around the world. Our unique combination of renowned frontline experi…",
+      "salary_estimate": "Listed SGD 15,500–31k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "AI",
+        "Security",
+        "Cyber",
+        "Cybersecurity",
+        "Threat",
+        "Incident Response",
+        "Lead"
+      ],
+      "score": 100,
+      "cv_score": 100,
+      "fit": [
+        "AI Security",
+        "Incident Response",
+        "Threat Detection / Intelligence",
+        "Leadership"
+      ],
+      "priority": "High",
+      "why_match": "Strong overlap with AI Security, Incident Response, Threat Detection / Intelligence. Ranked as AI-security, AI-enabled cybersecurity, with CV fit 100/100, role/security relevance 100/100, and staff/principal trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best AI-security role",
+        "Best AI-enabled cybersecurity role",
+        "Best incident-response/DFIR role",
+        "Best threat-detection/intelligence role",
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 100,
+        "cv_fit": 100,
+        "ai_security": 100,
+        "career_upside": 74,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 73,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Staff/principal",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "skillsets_to_build": [
+        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
+        "Detection/IR fundamentals: log analysis, incident scoping, containment, cloud telemetry, and post-incident hardening.",
+        "Threat-informed defence: ATT&CK mapping, detection hypotheses, threat hunting, purple-team validation, and measurable coverage improvements."
+      ],
+      "learning_gaps": [
+        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
+        "Prepare one IR/detection story with signals used, investigation decisions, and hardening outcome.",
+        "Prepare one attack-to-detection story showing telemetry, analytic logic, validation, and remediation feedback."
+      ],
+      "certifications_to_consider": [
+        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
+        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
+        "GCIA/GCIH/GCFA-style detection and incident-response training, or equivalent hands-on cloud telemetry labs."
+      ],
+      "environment_note": "Strong employer context: long-horizon capital / structured cyber environment; watch for consulting-delivery pressure and low hands-on ownership.",
+      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
+      "alert_reason": "score ≥ 85, AI-security signal, new this week",
+      "next_action": "Apply this refresh: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
+    },
+    {
+      "title": "Vulnerability Management Lead (Banking)",
+      "company": "TANGSPAC SEARCH PRIVATE LIMITED",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/vulnerability-management-lead-tangspac-search-aadf7c81382c74861f8b7896e7d0fc2b",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-02",
+      "summary": "A banking client is seeking an experienced Vulnerability Management Lead to lead vulnerability management and remediation initiatives across a complex enterprise technology environment. This role will partner closely with application development teams, infrastructure teams, cloud engineers, security architects, and bu…",
+      "salary_estimate": "Listed SGD 11k–13k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Vulnerability",
+        "Security",
+        "Engineer",
+        "Architect",
+        "Lead"
+      ],
+      "score": 93,
+      "cv_score": 100,
+      "fit": [
+        "App/Product Security",
+        "Security Architecture / Assurance",
+        "Leadership",
+        "Financial / Public-sector Security"
+      ],
+      "priority": "High",
+      "why_match": "Strong overlap with App/Product Security, Security Architecture / Assurance, Leadership. Ranked as product/AppSec, security architecture/assurance, with CV fit 100/100, role/security relevance 25/100, and lead/manager trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best product/AppSec role",
+        "Best security architecture/assurance role",
+        "Best vulnerability-research role",
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 93,
+        "cv_fit": 100,
+        "ai_security": 25,
+        "career_upside": 70,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 8,
+        "employer_context": 85,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Lead/manager",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "skillsets_to_build": [
+        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
+        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
+        "Security architecture and assurance: threat models, control design, technical assurance, exception handling, and evidence-led risk decisions.",
+        "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
+      ],
+      "learning_gaps": [
+        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
+        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
+        "Prepare architecture-review examples that connect a broken invariant to a practical control and verification plan.",
+        "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
+      ],
+      "certifications_to_consider": [
+        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience.",
+        "AWS Security Specialty, Azure Security Engineer, or Google Professional Cloud Security Engineer for platform-heavy AppSec roles.",
+        "Exploit-development / vulnerability-research track: source-code auditing, fuzzing, root-cause analysis, and disclosure-quality report practice."
+      ],
+      "environment_note": "Excellent employer context: financial-services security environment.",
+      "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
+      "alert_reason": "score ≥ 85, priority employer, new this week",
+      "next_action": "Apply this refresh: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
+    },
+    {
+      "title": "Application Security Manager",
+      "company": "DHL EXPRESS (SINGAPORE) PTE. LTD.",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/application-security-manager-dhl-express-7eb924d2efd37538b9d1052c50c12384",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-02",
+      "summary": "Role Purpose Reporting to the Domain Director in the Global Office, you will play a key role in strengthening the security of the business' applications across the software development lifecycle (SDLC). You will work closely with technology teams, architects, developers, and business stakeholders to embed security-by-…",
+      "salary_estimate": "Listed SGD 11k–15k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Security",
+        "Application Security",
+        "Architect",
+        "Manager"
+      ],
+      "score": 81,
+      "cv_score": 90,
+      "fit": [
+        "App/Product Security",
+        "Leadership"
+      ],
+      "priority": "Medium-high",
+      "why_match": "Strong overlap with App/Product Security, Leadership. Ranked as product/AppSec, cybersecurity leadership, with CV fit 90/100, role/security relevance 46/100, and staff/principal trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best product/AppSec role",
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 81,
+        "cv_fit": 90,
+        "ai_security": 46,
+        "career_upside": 62,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 61,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Staff/principal",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "skillsets_to_build": [
+        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
+      ],
+      "learning_gaps": [
+        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
+      ],
+      "certifications_to_consider": [
+        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
+        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
+        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
+      ],
+      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
+      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
+      "alert_reason": "new this week",
+      "next_action": "Shortlist: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
+    },
     {
       "title": "Head of SOC, Threat Intelligence & Incident Response",
       "company": "RANDSTAD PTE. LIMITED",
@@ -1349,80 +1577,11 @@
       ],
       "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
       "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "score ≥ 85, new this week",
-      "next_action": "Apply this refresh: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
-      "status_badge": "New this week",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "status": "New"
-    },
-    {
-      "title": "261007782 Senior Offensive Security Penetration Tester - Crypto and Digital Assets",
-      "company": "CITIBANK N.A.",
-      "location": "Singapore · East",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/261007782-senior-offensive-security-penetration-tester-crypto-digital-assets-citibank-na-351c74a154d0679448fbe5603b39a951",
-      "source": "MyCareersFuture",
-      "published_at": "2026-11-10",
-      "summary": "Whether you are an application developer or researcher looking to make the switch into the challenging, yet rewarding, world of information security, or you are an elite white-hat hacker, Citi is the place for you. Our team of world class, talented individuals, who are passionate about security, put their skills to th…",
-      "salary_estimate": "Listed SGD 16k–21k/mo",
-      "salary_confidence": "Listed — source-provided compensation",
-      "tags": [
-        "Security",
-        "Penetration Tester",
-        "Offensive Security",
-        "Researcher"
-      ],
-      "score": 87,
-      "cv_score": 62,
-      "fit": [
-        "Offensive Security",
-        "Financial / Public-sector Security"
-      ],
-      "priority": "High",
-      "why_match": "Strong overlap with Offensive Security, Financial / Public-sector Security. Ranked as offensive/pentest, vulnerability-research, with CV fit 62/100, role/security relevance 62/100, and senior trajectory.",
-      "possible_gap": "Confirm the work includes modern application/cloud targets and is not a narrow checklist testing role.",
-      "compensation_fit": 100,
-      "categories": [
-        "Best offensive/pentest role",
-        "Best vulnerability-research role"
-      ],
-      "score_breakdown": {
-        "final": 87,
-        "cv_fit": 62,
-        "ai_security": 62,
-        "career_upside": 70,
-        "location_fit": 100,
-        "freshness": 82,
-        "company_boost": 8,
-        "employer_context": 85,
-        "noise_penalty": 0,
-        "compensation_fit": 100,
-        "target_monthly_sgd": 11000,
-        "source_boost": 2
-      },
-      "seniority": "Senior",
-      "apply_angle": "Lead with offensive-security delivery, exploitability judgement, adversary emulation, and clear remediation guidance.",
-      "skillsets_to_build": [
-        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
-        "Offensive security delivery: web/cloud/API testing, adversary emulation, reporting, and risk-ranked remediation guidance.",
-        "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
-      ],
-      "learning_gaps": [
-        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
-        "Add evidence of modern cloud/API targets and business-impact exploit chains so the profile reads beyond checklist pentesting.",
-        "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
-      ],
-      "certifications_to_consider": [
-        "Use existing OSCP/OSWE/CRTO/CRTP as proof; add only role-specific cloud or adversary-emulation labs if the job asks for them.",
-        "Exploit-development / vulnerability-research track: source-code auditing, fuzzing, root-cause analysis, and disclosure-quality report practice."
-      ],
-      "environment_note": "Excellent employer context: financial-services security environment.",
-      "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
-      "alert_reason": "score ≥ 85, offensive-security signal, priority employer",
-      "next_action": "Prioritize follow-up: lead with offensive-security delivery, impact-based exploit chains, and remediation guidance.",
+      "alert_reason": "score ≥ 85",
+      "next_action": "Prioritize follow-up: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
       "status_badge": "Repeated high match",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
@@ -1494,149 +1653,71 @@
       "next_action": "Prioritize follow-up: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
       "status_badge": "Repeated high match",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
-      "title": "Security Engineer",
-      "company": "AMAZON WEB SERVICES SINGAPORE PRIVATE LIMITED",
+      "title": "Audit Director - Information and Cyber Security (ICS)",
+      "company": "STANDARD CHARTERED BANK",
       "location": "Singapore · Islandwide",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/security-engineer-amazon-web-services-singapore-b98430a1dc6af0c5f729406d57222c3a",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/audit-director-information-cyber-security-standard-chartered-bank-56ccd9bf436d131d2db2916dcae0a9ac",
       "source": "MyCareersFuture",
-      "published_at": "2026-11-26",
-      "summary": "Amazon Web Services (AWS) is looking for an experienced Security Engineer to join the Security Search and Observability organization. Our team builds and operates the detection, correlation, and vulnerability-management capabilities behind multiple security services such as AWS Security Hub, AWS CloudTrail, AWS GuardD…",
-      "salary_estimate": "Listed SGD 12k–19k/mo",
+      "published_at": "2026-12-04",
+      "summary": "Role Summary We are looking for a senior cyber security leader with deep technical and hands-on experience in a large, complex bank or comparable organisation. This is a senior leadership role responsible for setting the audit strategy and providing independent assurance across a complex and evolving Information and C…",
+      "salary_estimate": "Listed SGD 20k–25k/mo",
       "salary_confidence": "Listed — source-provided compensation",
       "tags": [
         "Security",
-        "Detection",
-        "Vulnerability",
-        "Engineer"
+        "Cyber",
+        "Lead"
       ],
-      "score": 68,
-      "cv_score": 41,
-      "fit": [
-        "App/Product Security",
-        "Cloud / Platform Security"
-      ],
-      "priority": "Medium",
-      "why_match": "Strong overlap with App/Product Security, Cloud / Platform Security. Ranked as product/AppSec, cloud/platform/DevSecOps, with CV fit 41/100, role/security relevance 34/100, and mid/senior trajectory.",
-      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
-      "compensation_fit": 100,
-      "categories": [
-        "Best product/AppSec role",
-        "Best cloud/platform/DevSecOps role",
-        "Best vulnerability-research role"
-      ],
-      "score_breakdown": {
-        "final": 68,
-        "cv_fit": 41,
-        "ai_security": 34,
-        "career_upside": 60,
-        "location_fit": 100,
-        "freshness": 100,
-        "company_boost": 8,
-        "employer_context": 55,
-        "noise_penalty": 0,
-        "compensation_fit": 100,
-        "target_monthly_sgd": 11000,
-        "source_boost": 2
-      },
-      "seniority": "Mid/senior",
-      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
-      "skillsets_to_build": [
-        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
-        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
-        "Detection/IR fundamentals: log analysis, incident scoping, containment, cloud telemetry, and post-incident hardening.",
-        "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
-      ],
-      "learning_gaps": [
-        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
-        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
-        "Prepare one IR/detection story with signals used, investigation decisions, and hardening outcome.",
-        "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
-      ],
-      "certifications_to_consider": [
-        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
-        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
-        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
-      ],
-      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
-      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "priority employer, new this week",
-      "next_action": "Watch: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
-      "status_badge": "New this week",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "status": "New"
-    },
-    {
-      "title": "Principal Security Solutions Architect, FSI Security and Compliance APJ , FSI Security and Compliance",
-      "company": "AMAZON WEB SERVICES SINGAPORE PRIVATE LIMITED",
-      "location": "Singapore · Central",
-      "url": "https://www.mycareersfuture.gov.sg/job/others/principal-security-solutions-architect-fsi-security-compliance-apj-fsi-security-compliance-amazon-web-services-singapore-6a1f8fcc031dea545082f4f7772e9b8d",
-      "source": "MyCareersFuture",
-      "published_at": "2026-11-25",
-      "summary": "Are you passionate about the impact of cloud computing on Financial Services, with a special focus on security? Do you have a unique combination of broad and deep security knowledge, coupled with business acumen and strong interpersonal skills? Amazon Web Services (AWS) is seeking a specialized Security Solutions Arch…",
-      "salary_estimate": "Listed SGD 26,333–34,333/mo",
-      "salary_confidence": "Listed — source-provided compensation",
-      "tags": [
-        "Security",
-        "Architect"
-      ],
-      "score": 62,
-      "cv_score": 55,
+      "score": 71,
+      "cv_score": 32,
       "fit": [
         "Leadership",
         "Financial / Public-sector Security"
       ],
       "priority": "Medium",
-      "why_match": "Strong overlap with Leadership, Financial / Public-sector Security. Ranked as cybersecurity leadership, with CV fit 55/100, role/security relevance 16/100, and staff/principal trajectory.",
-      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "why_match": "Strong overlap with Leadership, Financial / Public-sector Security. Ranked as cybersecurity leadership, with CV fit 32/100, role/security relevance 32/100, and staff/principal trajectory.",
+      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
       "compensation_fit": 100,
       "categories": [
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 62,
-        "cv_fit": 55,
-        "ai_security": 16,
-        "career_upside": 82,
+        "final": 71,
+        "cv_fit": 32,
+        "ai_security": 32,
+        "career_upside": 70,
         "location_fit": 100,
         "freshness": 100,
         "company_boost": 8,
-        "employer_context": 73,
-        "noise_penalty": 12,
+        "employer_context": 85,
+        "noise_penalty": 0,
         "compensation_fit": 100,
         "target_monthly_sgd": 11000,
         "source_boost": 2
       },
       "seniority": "Staff/principal",
-      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
       "skillsets_to_build": [
         "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
-        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
-        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design.",
-        "Cloud/platform security: IAM, Kubernetes/container boundaries, CI/CD, secrets handling, and cloud-native detection."
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
       ],
       "learning_gaps": [
         "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
-        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
-        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes.",
-        "Strengthen cloud threat-model examples and hands-on validation across at least one major cloud stack."
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
       ],
       "certifications_to_consider": [
-        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience.",
-        "AWS Security Specialty, Azure Security Engineer, or Google Professional Cloud Security Engineer for platform-heavy AppSec roles.",
         "Security leadership signal: CISSP/CISM only if the role explicitly values program ownership, governance, or senior stakeholder management."
       ],
-      "environment_note": "Strong employer context: financial-services security environment; verify the role is not compliance-only.",
+      "environment_note": "Excellent employer context: financial-services security environment.",
       "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
       "alert_reason": "priority employer, new this week",
       "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
       "status_badge": "New this week",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "status": "New"
     }
   ],
@@ -1744,122 +1825,199 @@
   ],
   "jobs": [
     {
-      "title": "Head of SOC, Threat Intelligence & Incident Response",
-      "company": "RANDSTAD PTE. LIMITED",
-      "location": "Singapore · Central",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/head-soc-threat-intelligence-incident-response-randstad-6a3cb880eb8a487fb6dcf361e71c03a9",
+      "title": "Principal Strategic Consultant, AI Security, Mandiant Consulting - Singapore",
+      "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
+      "location": "Singapore · West",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/principal-strategic-consultant-ai-security-mandiant-consulting-singapore-google-asia-pacific-d4b19f74e2b72264e9bec06ab6ee38bc",
       "source": "MyCareersFuture",
-      "published_at": "2026-11-30",
-      "summary": "Report directly to the CISO to lead multi-functional defense teams across SOC monitoring, threat intelligence, vulnerability management, and major incident response. Spearhead security orchestration, automated workflows, and AI-enabled detection capabilities across complex hybrid cloud, network, endpoint, and identity…",
-      "salary_estimate": "Listed SGD 18k–21k/mo",
+      "published_at": "2026-12-07",
+      "summary": "Product area Part of Google Cloud, Mandiant is a recognized leader in dynamic cyber defense, threat intelligence and incident response services. Mandiant's cybersecurity expertise has earned the trust of security professionals and company executives around the world. Our unique combination of renowned frontline experi…",
+      "salary_estimate": "Listed SGD 15,500–31k/mo",
       "salary_confidence": "Listed — source-provided compensation",
       "tags": [
+        "AI",
+        "Security",
+        "Cyber",
+        "Cybersecurity",
         "Threat",
         "Incident Response",
-        "AI",
-        "Ai-Enabled",
-        "Security",
-        "Detection",
-        "Vulnerability"
+        "Lead"
       ],
-      "score": 97,
+      "score": 100,
       "cv_score": 100,
       "fit": [
+        "AI Security",
         "Incident Response",
         "Threat Detection / Intelligence",
-        "Leadership",
-        "AI-enabled Cybersecurity"
+        "Leadership"
       ],
       "priority": "High",
-      "why_match": "Strong overlap with Incident Response, Threat Detection / Intelligence, Leadership. Ranked as AI-enabled cybersecurity, vulnerability-research, with CV fit 100/100, role/security relevance 100/100, and staff/principal trajectory.",
-      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
+      "why_match": "Strong overlap with AI Security, Incident Response, Threat Detection / Intelligence. Ranked as AI-security, AI-enabled cybersecurity, with CV fit 100/100, role/security relevance 100/100, and staff/principal trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
       "compensation_fit": 100,
       "categories": [
+        "Best AI-security role",
         "Best AI-enabled cybersecurity role",
-        "Best vulnerability-research role",
         "Best incident-response/DFIR role",
         "Best threat-detection/intelligence role",
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 97,
+        "final": 100,
         "cv_fit": 100,
         "ai_security": 100,
-        "career_upside": 62,
+        "career_upside": 74,
         "location_fit": 100,
         "freshness": 100,
         "company_boost": 0,
-        "employer_context": 61,
+        "employer_context": 73,
         "noise_penalty": 0,
         "compensation_fit": 100,
         "target_monthly_sgd": 11000,
         "source_boost": 2
       },
       "seniority": "Staff/principal",
-      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
       "skillsets_to_build": [
         "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
         "Detection/IR fundamentals: log analysis, incident scoping, containment, cloud telemetry, and post-incident hardening.",
-        "Threat-informed defence: ATT&CK mapping, detection hypotheses, threat hunting, purple-team validation, and measurable coverage improvements.",
-        "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
+        "Threat-informed defence: ATT&CK mapping, detection hypotheses, threat hunting, purple-team validation, and measurable coverage improvements."
       ],
       "learning_gaps": [
         "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
         "Prepare one IR/detection story with signals used, investigation decisions, and hardening outcome.",
-        "Prepare one attack-to-detection story showing telemetry, analytic logic, validation, and remediation feedback.",
-        "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
+        "Prepare one attack-to-detection story showing telemetry, analytic logic, validation, and remediation feedback."
       ],
       "certifications_to_consider": [
         "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
         "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
         "GCIA/GCIH/GCFA-style detection and incident-response training, or equivalent hands-on cloud telemetry labs."
       ],
-      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
+      "environment_note": "Strong employer context: long-horizon capital / structured cyber environment; watch for consulting-delivery pressure and low hands-on ownership.",
       "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "score ≥ 85, new this week",
+      "alert_reason": "score ≥ 85, AI-security signal, new this week",
       "next_action": "Apply this refresh: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
       "status_badge": "New this week",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "status": "New"
     },
     {
-      "title": "261007782 Senior Offensive Security Penetration Tester - Crypto and Digital Assets",
-      "company": "CITIBANK N.A.",
-      "location": "Singapore · East",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/261007782-senior-offensive-security-penetration-tester-crypto-digital-assets-citibank-na-351c74a154d0679448fbe5603b39a951",
+      "title": "Lead Cybersecurity Specialist (Offensive Security)",
+      "company": "JJ CONSULTING SERVICES",
+      "location": "Singapore · Islandwide",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/lead-cybersecurity-specialist-jj-consulting-services-575855e178d556003a9262e7ceb92c26",
       "source": "MyCareersFuture",
-      "published_at": "2026-11-10",
-      "summary": "Whether you are an application developer or researcher looking to make the switch into the challenging, yet rewarding, world of information security, or you are an elite white-hat hacker, Citi is the place for you. Our team of world class, talented individuals, who are passionate about security, put their skills to th…",
-      "salary_estimate": "Listed SGD 16k–21k/mo",
+      "published_at": "2026-12-04",
+      "summary": "​ Our Client is an established company in Singapore, who is seeking to recruit a Lead Cybersecurity Specialist (Offensive Security). Lead Cybersecurity Specialist (Offensive Security) As the Cybersecurity Specialist (Offensive Security) within the CISO Office, you will be the domain expert responsible for elevating th…",
+      "salary_estimate": "Listed SGD 12k–15k/mo",
       "salary_confidence": "Listed — source-provided compensation",
       "tags": [
         "Security",
-        "Penetration Tester",
+        "Cyber",
+        "Cybersecurity",
         "Offensive Security",
-        "Researcher"
+        "Lead",
+        "Specialist"
       ],
-      "score": 87,
-      "cv_score": 62,
+      "score": 78,
+      "cv_score": 76,
       "fit": [
         "Offensive Security",
-        "Financial / Public-sector Security"
+        "Leadership"
       ],
-      "priority": "High",
-      "why_match": "Strong overlap with Offensive Security, Financial / Public-sector Security. Ranked as offensive/pentest, vulnerability-research, with CV fit 62/100, role/security relevance 62/100, and senior trajectory.",
-      "possible_gap": "Confirm the work includes modern application/cloud targets and is not a narrow checklist testing role.",
+      "priority": "Medium-high",
+      "why_match": "Strong overlap with Offensive Security, Leadership. Ranked as offensive/pentest, cybersecurity leadership, with CV fit 76/100, role/security relevance 64/100, and lead/manager trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
       "compensation_fit": 100,
       "categories": [
         "Best offensive/pentest role",
-        "Best vulnerability-research role"
+        "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 87,
-        "cv_fit": 62,
-        "ai_security": 62,
+        "final": 78,
+        "cv_fit": 76,
+        "ai_security": 64,
+        "career_upside": 62,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 43,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Lead/manager",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "skillsets_to_build": [
+        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Offensive security delivery: web/cloud/API testing, adversary emulation, reporting, and risk-ranked remediation guidance.",
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
+      ],
+      "learning_gaps": [
+        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Add evidence of modern cloud/API targets and business-impact exploit chains so the profile reads beyond checklist pentesting.",
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
+      ],
+      "certifications_to_consider": [
+        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
+        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
+        "Use existing OSCP/OSWE/CRTO/CRTP as proof; add only role-specific cloud or adversary-emulation labs if the job asks for them."
+      ],
+      "environment_note": "Watch employer context: watch for consulting-delivery pressure and low hands-on ownership; apply only if scope, manager, and structure are strong.",
+      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
+      "alert_reason": "offensive-security signal",
+      "next_action": "Shortlist: lead with offensive-security delivery, impact-based exploit chains, and remediation guidance.",
+      "status_badge": "Still open",
+      "first_seen": "2026-05-17",
+      "last_seen": "2026-12-07",
+      "status": "Still open"
+    },
+    {
+      "title": "Vulnerability Management Lead (Banking)",
+      "company": "TANGSPAC SEARCH PRIVATE LIMITED",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/vulnerability-management-lead-tangspac-search-aadf7c81382c74861f8b7896e7d0fc2b",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-02",
+      "summary": "A banking client is seeking an experienced Vulnerability Management Lead to lead vulnerability management and remediation initiatives across a complex enterprise technology environment. This role will partner closely with application development teams, infrastructure teams, cloud engineers, security architects, and bu…",
+      "salary_estimate": "Listed SGD 11k–13k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Vulnerability",
+        "Security",
+        "Engineer",
+        "Architect",
+        "Lead"
+      ],
+      "score": 93,
+      "cv_score": 100,
+      "fit": [
+        "App/Product Security",
+        "Security Architecture / Assurance",
+        "Leadership",
+        "Financial / Public-sector Security"
+      ],
+      "priority": "High",
+      "why_match": "Strong overlap with App/Product Security, Security Architecture / Assurance, Leadership. Ranked as product/AppSec, security architecture/assurance, with CV fit 100/100, role/security relevance 25/100, and lead/manager trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best product/AppSec role",
+        "Best security architecture/assurance role",
+        "Best vulnerability-research role",
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 93,
+        "cv_fit": 100,
+        "ai_security": 25,
         "career_upside": 70,
         "location_fit": 100,
-        "freshness": 82,
+        "freshness": 100,
         "company_boost": 8,
         "employer_context": 85,
         "noise_penalty": 0,
@@ -1867,30 +2025,33 @@
         "target_monthly_sgd": 11000,
         "source_boost": 2
       },
-      "seniority": "Senior",
-      "apply_angle": "Lead with offensive-security delivery, exploitability judgement, adversary emulation, and clear remediation guidance.",
+      "seniority": "Lead/manager",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
       "skillsets_to_build": [
         "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
-        "Offensive security delivery: web/cloud/API testing, adversary emulation, reporting, and risk-ranked remediation guidance.",
+        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
+        "Security architecture and assurance: threat models, control design, technical assurance, exception handling, and evidence-led risk decisions.",
         "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
       ],
       "learning_gaps": [
         "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
-        "Add evidence of modern cloud/API targets and business-impact exploit chains so the profile reads beyond checklist pentesting.",
+        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
+        "Prepare architecture-review examples that connect a broken invariant to a practical control and verification plan.",
         "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
       ],
       "certifications_to_consider": [
-        "Use existing OSCP/OSWE/CRTO/CRTP as proof; add only role-specific cloud or adversary-emulation labs if the job asks for them.",
+        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience.",
+        "AWS Security Specialty, Azure Security Engineer, or Google Professional Cloud Security Engineer for platform-heavy AppSec roles.",
         "Exploit-development / vulnerability-research track: source-code auditing, fuzzing, root-cause analysis, and disclosure-quality report practice."
       ],
       "environment_note": "Excellent employer context: financial-services security environment.",
       "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
-      "alert_reason": "score ≥ 85, offensive-security signal, priority employer",
-      "next_action": "Prioritize follow-up: lead with offensive-security delivery, impact-based exploit chains, and remediation guidance.",
-      "status_badge": "Repeated high match",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
-      "status": "Still open"
+      "alert_reason": "score ≥ 85, priority employer, new this week",
+      "next_action": "Apply this refresh: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
     },
     {
       "title": "Lead Security Architect – Enterprise",
@@ -1909,7 +2070,7 @@
         "Architect",
         "Lead"
       ],
-      "score": 83,
+      "score": 81,
       "cv_score": 100,
       "fit": [
         "App/Product Security",
@@ -1926,12 +2087,12 @@
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 83,
+        "final": 81,
         "cv_fit": 100,
         "ai_security": 34,
         "career_upside": 74,
         "location_fit": 100,
-        "freshness": 82,
+        "freshness": 58,
         "company_boost": 0,
         "employer_context": 61,
         "noise_penalty": 0,
@@ -1964,77 +2125,7 @@
       "next_action": "Shortlist: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
       "status_badge": "Still open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
-      "status": "Still open"
-    },
-    {
-      "title": "Security Architect",
-      "company": "IBM SINGAPORE PTE LTD",
-      "location": "Singapore · Central",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/security-architect-ibm-singapore-287cd6e761a41284a12e12b6662eca6a",
-      "source": "MyCareersFuture",
-      "published_at": "2026-11-19",
-      "summary": "As a Security Architect in Security Intelligence & Operations Consulting Services, you will deliver technical expertise in client billable services, utilizing IBM's Security Intelligence and Operations Consulting assets and reference architectures. You will leverage your expertise in one or more Security Intelligence…",
-      "salary_estimate": "Listed SGD 12k–16k/mo",
-      "salary_confidence": "Listed — source-provided compensation",
-      "tags": [
-        "Security",
-        "Architect"
-      ],
-      "score": 76,
-      "cv_score": 100,
-      "fit": [
-        "App/Product Security",
-        "Security Architecture / Assurance",
-        "Leadership"
-      ],
-      "priority": "Medium-high",
-      "why_match": "Strong overlap with App/Product Security, Security Architecture / Assurance, Leadership. Ranked as product/AppSec, security architecture/assurance, with CV fit 100/100, role/security relevance 16/100, and lead/manager trajectory.",
-      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
-      "compensation_fit": 100,
-      "categories": [
-        "Best product/AppSec role",
-        "Best security architecture/assurance role",
-        "Best cybersecurity leadership role"
-      ],
-      "score_breakdown": {
-        "final": 76,
-        "cv_fit": 100,
-        "ai_security": 16,
-        "career_upside": 74,
-        "location_fit": 100,
-        "freshness": 82,
-        "company_boost": 0,
-        "employer_context": 43,
-        "noise_penalty": 0,
-        "compensation_fit": 100,
-        "target_monthly_sgd": 11000,
-        "source_boost": 2
-      },
-      "seniority": "Lead/manager",
-      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
-      "skillsets_to_build": [
-        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
-        "Security architecture and assurance: threat models, control design, technical assurance, exception handling, and evidence-led risk decisions.",
-        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
-      ],
-      "learning_gaps": [
-        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
-        "Prepare architecture-review examples that connect a broken invariant to a practical control and verification plan.",
-        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
-      ],
-      "certifications_to_consider": [
-        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
-        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
-        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
-      ],
-      "environment_note": "Watch employer context: watch for consulting-delivery pressure and low hands-on ownership; apply only if scope, manager, and structure are strong.",
-      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "",
-      "next_action": "Shortlist: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
-      "status_badge": "Still open",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
@@ -2107,81 +2198,88 @@
       "next_action": "Shortlist: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
       "status_badge": "Still open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
-      "title": "Security Engineer",
-      "company": "AMAZON WEB SERVICES SINGAPORE PRIVATE LIMITED",
-      "location": "Singapore · Islandwide",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/security-engineer-amazon-web-services-singapore-b98430a1dc6af0c5f729406d57222c3a",
+      "title": "Head of SOC, Threat Intelligence & Incident Response",
+      "company": "RANDSTAD PTE. LIMITED",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/head-soc-threat-intelligence-incident-response-randstad-6a3cb880eb8a487fb6dcf361e71c03a9",
       "source": "MyCareersFuture",
-      "published_at": "2026-11-26",
-      "summary": "Amazon Web Services (AWS) is looking for an experienced Security Engineer to join the Security Search and Observability organization. Our team builds and operates the detection, correlation, and vulnerability-management capabilities behind multiple security services such as AWS Security Hub, AWS CloudTrail, AWS GuardD…",
-      "salary_estimate": "Listed SGD 12k–19k/mo",
+      "published_at": "2026-11-30",
+      "summary": "Report directly to the CISO to lead multi-functional defense teams across SOC monitoring, threat intelligence, vulnerability management, and major incident response. Spearhead security orchestration, automated workflows, and AI-enabled detection capabilities across complex hybrid cloud, network, endpoint, and identity…",
+      "salary_estimate": "Listed SGD 18k–21k/mo",
       "salary_confidence": "Listed — source-provided compensation",
       "tags": [
+        "Threat",
+        "Incident Response",
+        "AI",
+        "Ai-Enabled",
         "Security",
         "Detection",
-        "Vulnerability",
-        "Engineer"
+        "Vulnerability"
       ],
-      "score": 68,
-      "cv_score": 41,
+      "score": 97,
+      "cv_score": 100,
       "fit": [
-        "App/Product Security",
-        "Cloud / Platform Security"
+        "Incident Response",
+        "Threat Detection / Intelligence",
+        "Leadership",
+        "AI-enabled Cybersecurity"
       ],
-      "priority": "Medium",
-      "why_match": "Strong overlap with App/Product Security, Cloud / Platform Security. Ranked as product/AppSec, cloud/platform/DevSecOps, with CV fit 41/100, role/security relevance 34/100, and mid/senior trajectory.",
+      "priority": "High",
+      "why_match": "Strong overlap with Incident Response, Threat Detection / Intelligence, Leadership. Ranked as AI-enabled cybersecurity, vulnerability-research, with CV fit 100/100, role/security relevance 100/100, and staff/principal trajectory.",
       "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
       "compensation_fit": 100,
       "categories": [
-        "Best product/AppSec role",
-        "Best cloud/platform/DevSecOps role",
-        "Best vulnerability-research role"
+        "Best AI-enabled cybersecurity role",
+        "Best vulnerability-research role",
+        "Best incident-response/DFIR role",
+        "Best threat-detection/intelligence role",
+        "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 68,
-        "cv_fit": 41,
-        "ai_security": 34,
-        "career_upside": 60,
+        "final": 97,
+        "cv_fit": 100,
+        "ai_security": 100,
+        "career_upside": 62,
         "location_fit": 100,
         "freshness": 100,
-        "company_boost": 8,
-        "employer_context": 55,
+        "company_boost": 0,
+        "employer_context": 61,
         "noise_penalty": 0,
         "compensation_fit": 100,
         "target_monthly_sgd": 11000,
         "source_boost": 2
       },
-      "seniority": "Mid/senior",
+      "seniority": "Staff/principal",
       "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
       "skillsets_to_build": [
         "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
-        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
         "Detection/IR fundamentals: log analysis, incident scoping, containment, cloud telemetry, and post-incident hardening.",
+        "Threat-informed defence: ATT&CK mapping, detection hypotheses, threat hunting, purple-team validation, and measurable coverage improvements.",
         "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
       ],
       "learning_gaps": [
         "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
-        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
         "Prepare one IR/detection story with signals used, investigation decisions, and hardening outcome.",
+        "Prepare one attack-to-detection story showing telemetry, analytic logic, validation, and remediation feedback.",
         "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
       ],
       "certifications_to_consider": [
         "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
         "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
-        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
+        "GCIA/GCIH/GCFA-style detection and incident-response training, or equivalent hands-on cloud telemetry labs."
       ],
       "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
       "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "priority employer, new this week",
-      "next_action": "Watch: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
-      "status_badge": "New this week",
+      "alert_reason": "score ≥ 85",
+      "next_action": "Prioritize follow-up: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
+      "status_badge": "Repeated high match",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "status": "New"
+      "last_seen": "2026-12-07",
+      "status": "Still open"
     },
     {
       "title": "Global AI Security Manager",
@@ -2252,154 +2350,78 @@
       "next_action": "Prioritize follow-up: lead with AI/LLM trust-boundary testing, prompt-injection/RAG abuse cases, and concrete mitigation evidence.",
       "status_badge": "Repeated high match",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
-      "title": "Lead Cybersecurity Specialist (Offensive Security)",
-      "company": "JJ CONSULTING SERVICES",
-      "location": "Singapore · Islandwide",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/lead-cybersecurity-specialist-jj-consulting-services-594554dae49fc105d73b9d442a74520a",
+      "title": "Application Security Manager",
+      "company": "DHL EXPRESS (SINGAPORE) PTE. LTD.",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/application-security-manager-dhl-express-7eb924d2efd37538b9d1052c50c12384",
       "source": "MyCareersFuture",
-      "published_at": "2026-11-26",
-      "summary": "​ Our Client is an established company in Singapore, who is seeking to recruit a Lead Cybersecurity Specialist (Offensive Security). Lead Cybersecurity Specialist (Offensive Security) As the Cybersecurity Specialist (Offensive Security) within the CISO Office, you will be the domain expert responsible for elevating th…",
-      "salary_estimate": "Listed SGD 12k–15k/mo",
+      "published_at": "2026-12-02",
+      "summary": "Role Purpose Reporting to the Domain Director in the Global Office, you will play a key role in strengthening the security of the business' applications across the software development lifecycle (SDLC). You will work closely with technology teams, architects, developers, and business stakeholders to embed security-by-…",
+      "salary_estimate": "Listed SGD 11k–15k/mo",
       "salary_confidence": "Listed — source-provided compensation",
       "tags": [
         "Security",
-        "Cyber",
-        "Cybersecurity",
-        "Offensive Security",
-        "Lead",
-        "Specialist"
+        "Application Security",
+        "Architect",
+        "Manager"
       ],
-      "score": 78,
-      "cv_score": 76,
+      "score": 81,
+      "cv_score": 90,
       "fit": [
-        "Offensive Security",
+        "App/Product Security",
         "Leadership"
       ],
       "priority": "Medium-high",
-      "why_match": "Strong overlap with Offensive Security, Leadership. Ranked as offensive/pentest, cybersecurity leadership, with CV fit 76/100, role/security relevance 64/100, and lead/manager trajectory.",
+      "why_match": "Strong overlap with App/Product Security, Leadership. Ranked as product/AppSec, cybersecurity leadership, with CV fit 90/100, role/security relevance 46/100, and staff/principal trajectory.",
       "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
       "compensation_fit": 100,
       "categories": [
-        "Best offensive/pentest role",
+        "Best product/AppSec role",
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 78,
-        "cv_fit": 76,
-        "ai_security": 64,
+        "final": 81,
+        "cv_fit": 90,
+        "ai_security": 46,
         "career_upside": 62,
         "location_fit": 100,
         "freshness": 100,
         "company_boost": 0,
-        "employer_context": 43,
-        "noise_penalty": 0,
-        "compensation_fit": 100,
-        "target_monthly_sgd": 11000,
-        "source_boost": 2
-      },
-      "seniority": "Lead/manager",
-      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
-      "skillsets_to_build": [
-        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
-        "Offensive security delivery: web/cloud/API testing, adversary emulation, reporting, and risk-ranked remediation guidance.",
-        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
-      ],
-      "learning_gaps": [
-        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
-        "Add evidence of modern cloud/API targets and business-impact exploit chains so the profile reads beyond checklist pentesting.",
-        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
-      ],
-      "certifications_to_consider": [
-        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
-        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
-        "Use existing OSCP/OSWE/CRTO/CRTP as proof; add only role-specific cloud or adversary-emulation labs if the job asks for them."
-      ],
-      "environment_note": "Watch employer context: watch for consulting-delivery pressure and low hands-on ownership; apply only if scope, manager, and structure are strong.",
-      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "offensive-security signal",
-      "next_action": "Shortlist: lead with offensive-security delivery, impact-based exploit chains, and remediation guidance.",
-      "status_badge": "Still open",
-      "first_seen": "2026-05-17",
-      "last_seen": "2026-11-30",
-      "status": "Still open"
-    },
-    {
-      "title": "Group Head of Cybersecurity (MNC / East) [EL]",
-      "company": "WECRUIT PTE. LTD.",
-      "location": "Singapore · Islandwide",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/group-head-cybersecurity-el-wecruit-861e328432358591ad06d39424c2cbc7",
-      "source": "MyCareersFuture",
-      "published_at": "2026-11-20",
-      "summary": "Responsibilities Define and implement the Group’s global cybersecurity operating model, including governance, decision rights, responsibilities, escalation protocols and regional coordination. Develop the Group cybersecurity architecture and strategic roadmap covering network security, zero-trust access, endpoint and…",
-      "salary_estimate": "Listed SGD 17k–25k/mo",
-      "salary_confidence": "Listed — source-provided compensation",
-      "tags": [
-        "Security",
-        "Cyber",
-        "Cybersecurity",
-        "Architect"
-      ],
-      "score": 76,
-      "cv_score": 62,
-      "fit": [
-        "App/Product Security",
-        "Security Architecture / Assurance",
-        "Leadership"
-      ],
-      "priority": "Medium-high",
-      "why_match": "Strong overlap with App/Product Security, Security Architecture / Assurance, Leadership. Ranked as product/AppSec, security architecture/assurance, with CV fit 62/100, role/security relevance 48/100, and staff/principal trajectory.",
-      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
-      "compensation_fit": 100,
-      "categories": [
-        "Best product/AppSec role",
-        "Best security architecture/assurance role",
-        "Best cybersecurity leadership role"
-      ],
-      "score_breakdown": {
-        "final": 76,
-        "cv_fit": 62,
-        "ai_security": 48,
-        "career_upside": 62,
-        "location_fit": 100,
-        "freshness": 82,
-        "company_boost": 0,
-        "employer_context": 91,
+        "employer_context": 61,
         "noise_penalty": 0,
         "compensation_fit": 100,
         "target_monthly_sgd": 11000,
         "source_boost": 2
       },
       "seniority": "Staff/principal",
-      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
       "skillsets_to_build": [
         "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
-        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
         "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
-        "Security architecture and assurance: threat models, control design, technical assurance, exception handling, and evidence-led risk decisions."
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
       ],
       "learning_gaps": [
         "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
-        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
         "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
-        "Prepare architecture-review examples that connect a broken invariant to a practical control and verification plan."
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
       ],
       "certifications_to_consider": [
         "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
         "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
         "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
       ],
-      "environment_note": "Excellent employer context: long-horizon capital / structured cyber environment.",
+      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
       "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "",
+      "alert_reason": "new this week",
       "next_action": "Shortlist: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
-      "status_badge": "Still open",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-11-30",
-      "status": "Still open"
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
     },
     {
       "title": "Senior Security Solution Architect, APJC Customer Security, APJC Customer Security",
@@ -2468,7 +2490,290 @@
       "next_action": "Shortlist: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
       "status_badge": "Still open",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "status": "Still open"
+    },
+    {
+      "title": "Information Technology - Principal Technologist (Application Security Architect)",
+      "company": "SINGAPORE AIRLINES LIMITED",
+      "location": "Singapore · East",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/information-technology-principal-technologist-singapore-airlines-314ec6cdc634e2d71f07f15f4a8ee739",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-04",
+      "summary": "We are seeking a Software Security Architect with a strong development and solution background to lead our internal security consulting team and design security solutions that enable business outcomes while maintaining robust security postures. This role reports to CISO. Key Responsibilities Application Security Revie…",
+      "salary_estimate": "Listed SGD 12k–24k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Security",
+        "Application Security",
+        "Architect",
+        "Lead"
+      ],
+      "score": 72,
+      "cv_score": 100,
+      "fit": [
+        "App/Product Security",
+        "Security Architecture / Assurance",
+        "Leadership"
+      ],
+      "priority": "Medium",
+      "why_match": "Strong overlap with App/Product Security, Security Architecture / Assurance, Leadership. Ranked as product/AppSec, security architecture/assurance, with CV fit 100/100, role/security relevance 46/100, and staff/principal trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best product/AppSec role",
+        "Best security architecture/assurance role",
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 72,
+        "cv_fit": 100,
+        "ai_security": 46,
+        "career_upside": 74,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 61,
+        "noise_penalty": 14,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Staff/principal",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "skillsets_to_build": [
+        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
+        "Security architecture and assurance: threat models, control design, technical assurance, exception handling, and evidence-led risk decisions.",
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
+      ],
+      "learning_gaps": [
+        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
+        "Prepare architecture-review examples that connect a broken invariant to a practical control and verification plan.",
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
+      ],
+      "certifications_to_consider": [
+        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
+        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
+        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
+      ],
+      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
+      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
+      "alert_reason": "",
+      "next_action": "Watch: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
+      "status_badge": "Still open",
+      "first_seen": "2026-08-24",
+      "last_seen": "2026-12-07",
+      "status": "Still open"
+    },
+    {
+      "title": "Audit Director - Information and Cyber Security (ICS)",
+      "company": "STANDARD CHARTERED BANK",
+      "location": "Singapore · Islandwide",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/audit-director-information-cyber-security-standard-chartered-bank-56ccd9bf436d131d2db2916dcae0a9ac",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-04",
+      "summary": "Role Summary We are looking for a senior cyber security leader with deep technical and hands-on experience in a large, complex bank or comparable organisation. This is a senior leadership role responsible for setting the audit strategy and providing independent assurance across a complex and evolving Information and C…",
+      "salary_estimate": "Listed SGD 20k–25k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Security",
+        "Cyber",
+        "Lead"
+      ],
+      "score": 71,
+      "cv_score": 32,
+      "fit": [
+        "Leadership",
+        "Financial / Public-sector Security"
+      ],
+      "priority": "Medium",
+      "why_match": "Strong overlap with Leadership, Financial / Public-sector Security. Ranked as cybersecurity leadership, with CV fit 32/100, role/security relevance 32/100, and staff/principal trajectory.",
+      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 71,
+        "cv_fit": 32,
+        "ai_security": 32,
+        "career_upside": 70,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 8,
+        "employer_context": 85,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Staff/principal",
+      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
+      "skillsets_to_build": [
+        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
+      ],
+      "learning_gaps": [
+        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
+      ],
+      "certifications_to_consider": [
+        "Security leadership signal: CISSP/CISM only if the role explicitly values program ownership, governance, or senior stakeholder management."
+      ],
+      "environment_note": "Excellent employer context: financial-services security environment.",
+      "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
+      "alert_reason": "priority employer, new this week",
+      "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
+    },
+    {
+      "title": "Senior Cybersecurity Manager (Privacy Compliance)",
+      "company": "ADECCO PERSONNEL PTE LTD",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-cybersecurity-manager-adecco-personnel-90b11fd1f717441561cad75096bf41bc",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-01",
+      "summary": "Job Description & Requirements The Opportunity Opportunity with a leading cloud technology and digital services provider . Work location: Singapore. Regional role covering Singapore, Malaysia, Indonesia, and Thailand . Drive security, privacy, regulatory compliance, and cloud governance initiatives across Southeast As…",
+      "salary_estimate": "Listed SGD 13k–16k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Security",
+        "Cyber",
+        "Cybersecurity",
+        "Manager",
+        "Lead"
+      ],
+      "score": 67,
+      "cv_score": 80,
+      "fit": [
+        "Leadership",
+        "Financial / Public-sector Security"
+      ],
+      "priority": "Medium",
+      "why_match": "Strong overlap with Leadership, Financial / Public-sector Security. Ranked as cybersecurity leadership, with CV fit 80/100, role/security relevance 48/100, and lead/manager trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 67,
+        "cv_fit": 80,
+        "ai_security": 48,
+        "career_upside": 62,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 67,
+        "noise_penalty": 12,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Lead/manager",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
+      "skillsets_to_build": [
+        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design.",
+        "Cloud/platform security: IAM, Kubernetes/container boundaries, CI/CD, secrets handling, and cloud-native detection."
+      ],
+      "learning_gaps": [
+        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes.",
+        "Strengthen cloud threat-model examples and hands-on validation across at least one major cloud stack."
+      ],
+      "certifications_to_consider": [
+        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
+        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
+        "Security leadership signal: CISSP/CISM only if the role explicitly values program ownership, governance, or senior stakeholder management."
+      ],
+      "environment_note": "Usable employer context: public-sector or regulator cyber environment; verify the role is not compliance-only; validate team maturity and scope.",
+      "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
+      "alert_reason": "new this week",
+      "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
+    },
+    {
+      "title": "Security Engineer",
+      "company": "AMAZON WEB SERVICES SINGAPORE PRIVATE LIMITED",
+      "location": "Singapore · Islandwide",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/security-engineer-amazon-web-services-singapore-b98430a1dc6af0c5f729406d57222c3a",
+      "source": "MyCareersFuture",
+      "published_at": "2026-11-26",
+      "summary": "Amazon Web Services (AWS) is looking for an experienced Security Engineer to join the Security Search and Observability organization. Our team builds and operates the detection, correlation, and vulnerability-management capabilities behind multiple security services such as AWS Security Hub, AWS CloudTrail, AWS GuardD…",
+      "salary_estimate": "Listed SGD 12k–19k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Security",
+        "Detection",
+        "Vulnerability",
+        "Engineer"
+      ],
+      "score": 67,
+      "cv_score": 41,
+      "fit": [
+        "App/Product Security",
+        "Cloud / Platform Security"
+      ],
+      "priority": "Medium",
+      "why_match": "Strong overlap with App/Product Security, Cloud / Platform Security. Ranked as product/AppSec, cloud/platform/DevSecOps, with CV fit 41/100, role/security relevance 34/100, and mid/senior trajectory.",
+      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best product/AppSec role",
+        "Best cloud/platform/DevSecOps role",
+        "Best vulnerability-research role"
+      ],
+      "score_breakdown": {
+        "final": 67,
+        "cv_fit": 41,
+        "ai_security": 34,
+        "career_upside": 60,
+        "location_fit": 100,
+        "freshness": 82,
+        "company_boost": 8,
+        "employer_context": 55,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Mid/senior",
+      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
+      "skillsets_to_build": [
+        "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
+        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
+        "Detection/IR fundamentals: log analysis, incident scoping, containment, cloud telemetry, and post-incident hardening.",
+        "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation."
+      ],
+      "learning_gaps": [
+        "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
+        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
+        "Prepare one IR/detection story with signals used, investigation decisions, and hardening outcome.",
+        "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence."
+      ],
+      "certifications_to_consider": [
+        "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
+        "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
+        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
+      ],
+      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
+      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
+      "alert_reason": "priority employer",
+      "next_action": "Watch: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
+      "status_badge": "Still open",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
@@ -2477,7 +2782,7 @@
       "location": "Remote - California",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8470847002",
       "source": "Greenhouse",
-      "published_at": "2026-11-19",
+      "published_at": "2026-12-04",
       "summary": "RDQ227R1175 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. About Databricks Databricks is the data and AI company. More than 12,000 organizations worldwide — including Comcast, Condé Nast, Grammarly, and over 50% of the Fortune 500 — rely on t…",
       "salary_estimate": "Est. SGD 187k–350k/yr",
       "salary_confidence": "Estimated — seniority/company/location fallback",
@@ -2486,7 +2791,7 @@
         "AI",
         "Manager"
       ],
-      "score": 66,
+      "score": 67,
       "cv_score": 34,
       "fit": [
         "Leadership"
@@ -2499,12 +2804,12 @@
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 66,
+        "final": 67,
         "cv_fit": 34,
         "ai_security": 45,
         "career_upside": 70,
         "location_fit": 86,
-        "freshness": 82,
+        "freshness": 100,
         "company_boost": 8,
         "employer_context": 61,
         "noise_penalty": 0,
@@ -2532,7 +2837,7 @@
       "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
       "status_badge": "Still open",
       "first_seen": "2026-09-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
@@ -2551,7 +2856,7 @@
         "Manager",
         "Lead"
       ],
-      "score": 65,
+      "score": 64,
       "cv_score": 39,
       "fit": [
         "Leadership"
@@ -2564,12 +2869,12 @@
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 65,
+        "final": 64,
         "cv_fit": 39,
         "ai_security": 32,
         "career_upside": 70,
         "location_fit": 86,
-        "freshness": 82,
+        "freshness": 58,
         "company_boost": 8,
         "employer_context": 61,
         "noise_penalty": 0,
@@ -2593,7 +2898,7 @@
       "next_action": "Watch: lead with AppSec/product-security stories: code review, exploitability triage, and engineering-ready fixes.",
       "status_badge": "Still open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
@@ -2653,77 +2958,77 @@
       "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
       "status_badge": "Still open",
       "first_seen": "2026-07-06",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
-      "title": "Global Head of Cybersecurity & Information Security [EL]",
-      "company": "WECRUIT PTE. LTD.",
-      "location": "Singapore · Islandwide",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/global-head-cybersecurity-information-security-el-wecruit-69b7a49acb3483270b60d2cfc9c8a267",
+      "title": "IT Security Governance and Assurance Lead",
+      "company": "BANKING COMPUTER SERVICES PRIVATE LIMITED",
+      "location": "Singapore · Central",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/security-governance-assurance-lead-banking-computer-services-9481607532ea2fc1a62de60523852af2",
       "source": "MyCareersFuture",
-      "published_at": "2026-11-20",
-      "summary": "The Role We are looking for an experienced cybersecurity leader to drive the Group’s cybersecurity strategy, architecture, governance and operational capabilities across a geographically distributed organisation. What You Will Do Lead the Group cybersecurity strategy, operating model and transformation roadmap. Establ…",
-      "salary_estimate": "Listed SGD 17,500–24k/mo",
+      "published_at": "2026-12-01",
+      "summary": "Team and Position Summary The IT Security Team at BCS ensures the security, availability and resilience of BCS systems, protecting data and mitigating emerging cyber threats in alignment with regulatory requirements. The Security Governance and Assurance (SGA) unit is a key function within IT Security, responsible to…",
+      "salary_estimate": "Listed SGD 11k–14,800/mo",
       "salary_confidence": "Listed — source-provided compensation",
       "tags": [
         "Security",
         "Cyber",
-        "Cybersecurity",
-        "Architect",
+        "Threat",
         "Lead"
       ],
-      "score": 60,
-      "cv_score": 30,
+      "score": 61,
+      "cv_score": 69,
       "fit": [
-        "Leadership"
+        "Leadership",
+        "Financial / Public-sector Security"
       ],
       "priority": "Medium",
-      "why_match": "Strong overlap with Leadership. Ranked as cybersecurity leadership, with CV fit 30/100, role/security relevance 48/100, and staff/principal trajectory.",
-      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
+      "why_match": "Strong overlap with Leadership, Financial / Public-sector Security. Ranked as cybersecurity leadership, with CV fit 69/100, role/security relevance 34/100, and lead/manager trajectory.",
+      "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
       "compensation_fit": 100,
       "categories": [
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 60,
-        "cv_fit": 30,
-        "ai_security": 48,
+        "final": 61,
+        "cv_fit": 69,
+        "ai_security": 34,
         "career_upside": 62,
         "location_fit": 100,
-        "freshness": 82,
+        "freshness": 100,
         "company_boost": 0,
-        "employer_context": 61,
-        "noise_penalty": 0,
+        "employer_context": 73,
+        "noise_penalty": 12,
         "compensation_fit": 100,
         "target_monthly_sgd": 11000,
         "source_boost": 2
       },
-      "seniority": "Staff/principal",
-      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
+      "seniority": "Lead/manager",
+      "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
       "skillsets_to_build": [
         "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
-        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
+        "Financial/public-sector AI risk framing: model-risk language, AI governance controls, secure SDLC, third-party risk, and board-ready cyber impact.",
         "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
       ],
       "learning_gaps": [
         "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
-        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
+        "Translate offensive AI-security work into risk, control, and governance outcomes without losing technical evidence.",
         "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
       ],
       "certifications_to_consider": [
         "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
         "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
-        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
+        "Security leadership signal: CISSP/CISM only if the role explicitly values program ownership, governance, or senior stakeholder management."
       ],
-      "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
-      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "",
+      "environment_note": "Strong employer context: financial-services security environment; verify the role is not compliance-only.",
+      "role_focus": "Focus on converting AI-security research into enterprise risk language: model risk, control design, regulator-ready evidence, and senior stakeholder narratives.",
+      "alert_reason": "new this week",
       "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
-      "status_badge": "Still open",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-11-30",
-      "status": "Still open"
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
     },
     {
       "title": "Associate Director, Security",
@@ -2743,12 +3048,12 @@
         "Risk",
         "Lead"
       ],
-      "score": 60,
+      "score": 59,
       "cv_score": 16,
       "fit": [
         "Leadership"
       ],
-      "priority": "Medium",
+      "priority": "Watchlist",
       "why_match": "Strong overlap with Leadership. Ranked as cybersecurity leadership, with CV fit 16/100, role/security relevance 72/100, and staff/principal trajectory.",
       "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
       "compensation_fit": 100,
@@ -2756,12 +3061,12 @@
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 60,
+        "final": 59,
         "cv_fit": 16,
         "ai_security": 72,
         "career_upside": 62,
         "location_fit": 100,
-        "freshness": 82,
+        "freshness": 58,
         "company_boost": 0,
         "employer_context": 61,
         "noise_penalty": 0,
@@ -2792,48 +3097,45 @@
       "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
       "status_badge": "Still open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "status": "Still open"
     },
     {
-      "title": "National Security Lead, APAC",
-      "company": "Anthropic",
-      "location": "Canberra, Australia",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475099008",
+      "title": "Consulting Architect - Security",
+      "company": "Elastic",
+      "location": "Singapore",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8442528&gh_jid=8442528",
       "source": "Greenhouse",
-      "published_at": "2026-11-08",
-      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build bene…",
-      "salary_estimate": "Est. SGD 170k–280k/yr",
+      "published_at": "2026-12-05",
+      "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI t…",
+      "salary_estimate": "Est. SGD 190k–300k/yr",
       "salary_confidence": "Estimated — seniority/company/location fallback",
       "tags": [
         "Security",
         "AI",
-        "Engineer",
-        "Researcher",
-        "Lead"
+        "Architect"
       ],
-      "score": 57,
+      "score": 58,
       "cv_score": 34,
       "fit": [
         "Leadership"
       ],
-      "priority": "Watchlist",
-      "why_match": "Strong overlap with Leadership. Ranked as vulnerability-research, cybersecurity leadership, with CV fit 34/100, role/security relevance 45/100, and lead/manager trajectory.",
+      "priority": "Medium",
+      "why_match": "Strong overlap with Leadership. Ranked as cybersecurity leadership, with CV fit 34/100, role/security relevance 45/100, and lead/manager trajectory.",
       "possible_gap": "Be ready to show senior ownership, stakeholder influence, and examples of turning findings into durable engineering fixes.",
       "compensation_fit": 100,
       "categories": [
-        "Best vulnerability-research role",
         "Best cybersecurity leadership role"
       ],
       "score_breakdown": {
-        "final": 57,
+        "final": 58,
         "cv_fit": 34,
         "ai_security": 45,
-        "career_upside": 70,
-        "location_fit": 0,
-        "freshness": 58,
-        "company_boost": 8,
-        "employer_context": 61,
+        "career_upside": 74,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 43,
         "noise_penalty": 0,
         "compensation_fit": 100,
         "target_monthly_sgd": 11000
@@ -2842,27 +3144,89 @@
       "apply_angle": "Position around senior security ownership: prioritization, cross-functional influence, and durable remediation plans.",
       "skillsets_to_build": [
         "AI/LLM security testing: prompt injection, tool-use boundaries, RAG abuse cases, model/data leakage, and agent sandboxing.",
-        "Vulnerability research craft: root-cause analysis, reproducible PoCs, variant analysis, disclosure-quality writeups, and patch validation.",
+        "Product/AppSec depth: secure design reviews, source-code review, exploitability triage, threat modeling, and engineering remediation.",
         "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
       ],
       "learning_gaps": [
         "Package 2-3 concise AI-security case studies showing threat model → exploit path → mitigation → verification.",
-        "Keep a public-safe research portfolio with sanitized PoCs, diagrams, and before/after patch evidence.",
+        "Build code-level security fixes and concise design-review writeups, not only assessment findings.",
         "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
       ],
       "certifications_to_consider": [
         "AI/LLM security specialization: OWASP Top 10 for LLM Apps, MITRE ATLAS, prompt-injection labs, and one public agent/RAG security writeup.",
         "AI governance/model-risk track: NIST AI RMF, ISO/IEC 42001 awareness, and practical AI control mapping if the role is financial-services or regulator-facing.",
-        "GCIA/GCIH/GCFA-style detection and incident-response training, or equivalent hands-on cloud telemetry labs."
+        "CSSLP or a secure-code-review course to signal product-security and SDLC depth beyond testing-only experience."
+      ],
+      "environment_note": "Watch employer context: watch for consulting-delivery pressure and low hands-on ownership; apply only if scope, manager, and structure are strong.",
+      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
+      "alert_reason": "new this week",
+      "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
+    },
+    {
+      "title": "Director, Cybersecurity Operations & Resilience",
+      "company": "MICHAEL PAGE (PERSONNEL) PTE. LTD.",
+      "location": "Singapore · Islandwide",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/director-cybersecurity-operations-resilience-michael-page-8151cf789522de026e103cbd3fd9d500",
+      "source": "MyCareersFuture",
+      "published_at": "2026-12-03",
+      "summary": "Lead and shape the future of cyber defence at scale Drive transformation with advanced technologies and strong executive exposure About Our Client Our client is a leading technology-driven organisation supporting millions of users and critical digital services across the region. With cybersecurity positioned as a stra…",
+      "salary_estimate": "Listed SGD 16k–19k/mo",
+      "salary_confidence": "Listed — source-provided compensation",
+      "tags": [
+        "Security",
+        "Cyber",
+        "Cybersecurity",
+        "Lead"
+      ],
+      "score": 56,
+      "cv_score": 16,
+      "fit": [
+        "Leadership"
+      ],
+      "priority": "Watchlist",
+      "why_match": "Strong overlap with Leadership. Ranked as cybersecurity leadership, with CV fit 16/100, role/security relevance 48/100, and staff/principal trajectory.",
+      "possible_gap": "Verify the day-to-day scope is technical and not mostly compliance, sales, or generic security operations.",
+      "compensation_fit": 100,
+      "categories": [
+        "Best cybersecurity leadership role"
+      ],
+      "score_breakdown": {
+        "final": 56,
+        "cv_fit": 16,
+        "ai_security": 48,
+        "career_upside": 62,
+        "location_fit": 100,
+        "freshness": 100,
+        "company_boost": 0,
+        "employer_context": 61,
+        "noise_penalty": 0,
+        "compensation_fit": 100,
+        "target_monthly_sgd": 11000,
+        "source_boost": 2
+      },
+      "seniority": "Staff/principal",
+      "apply_angle": "Frame the pitch around technical security judgement, practical fixes, and ability to work across engineering teams.",
+      "skillsets_to_build": [
+        "Senior influence: prioritization, stakeholder management, roadmap ownership, metrics, and mentoring/security-program design."
+      ],
+      "learning_gaps": [
+        "Collect examples where you influenced teams, set security direction, and converted findings into durable process or platform changes."
+      ],
+      "certifications_to_consider": [
+        "Security leadership signal: CISSP/CISM only if the role explicitly values program ownership, governance, or senior stakeholder management."
       ],
       "environment_note": "Usable employer context: general security employer context; validate team maturity and scope.",
-      "role_focus": "Focus on a portfolio of AI-security proofs: prompt/RAG abuse, agent tool boundaries, mitigation design, and verification evidence.",
-      "alert_reason": "priority employer",
-      "next_action": "Watch: lead with vulnerability research craft: root cause, reproducible evidence, variant analysis, and patch validation.",
-      "status_badge": "Still open",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-30",
-      "status": "Still open"
+      "role_focus": "Focus on senior ownership: roadmap choices, prioritization, metrics, mentoring, and cross-functional influence.",
+      "alert_reason": "new this week",
+      "next_action": "Watch: lead with senior ownership, roadmap tradeoffs, stakeholder influence, and durable security-program improvements.",
+      "status_badge": "New this week",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "New"
     }
   ]
 }
