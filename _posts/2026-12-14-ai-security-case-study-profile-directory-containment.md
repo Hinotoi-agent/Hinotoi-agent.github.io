@@ -4,13 +4,21 @@ title: "A profile name should select a directory, not supply a path"
 date: 2026-12-14 05:00:00 +0800
 permalink: /2026/12/14/ai-security-case-study-profile-directory-containment/
 takeaway: "Reject a profile name before it can change the agent’s home or remove a directory. Test what stayed in place, not just which exception was raised."
-categories: [case-study, ai-security]
+categories: [case-study, ai-security, daily-security]
 tags: [case-study, path-traversal, profile-isolation, filesystem, regression-testing]
 ---
 
 ## Signal
 
 In Hermes WebUI, switching profiles changes the directory the agent uses for configuration, skills, and memory. Deleting a profile can remove a directory. Both operations start with the same small input: a profile name.
+
+## Merged PRs
+
+None in this window.
+
+## What shipped or moved
+
+The profile fix landed in April. On December 14 I checked that revision and recorded two results separately: what the upstream tests assert and what I saw on disk before the tests cleaned up.
 
 ## Threat model
 
@@ -37,9 +45,21 @@ I ran the three [profile-path regressions at the merged revision](https://github
 
 These are checks of the profile functions on a temporary filesystem, not HTTP authentication tests.
 
+## Observed pattern
+
+The two rejection tests stop at the exception. The successful switch test goes further: it reads back the active home. That difference is why I checked the state after each rejection, too.
+
+## External reference
+
+[pytest’s guide to expected exceptions](https://docs.pytest.org/en/stable/how-to/assert.html#assertions-about-expected-exceptions) explains what `pytest.raises` checks. A matching exception satisfies that assertion even if the function changed a file first.
+
 ## What was learned
 
-A function can change state and then raise the expected exception. The most useful moment to inspect a rejected profile switch is *after* the exception and *before* the fixture deletes the evidence.
+The extra checks passed at the tested revision. Someone rerunning the upstream tests alone would see the same two rejections, but would not be alerted by those tests if the directory or profile marker changed before the exception.
+
+## Takeaways
+
+“The outside directory survived my run” and “the regression checks that it survives” are different claims. Only the first is supported here.
 
 ## Repeat next time
 
@@ -47,4 +67,4 @@ For a rejected switch, check which home is still active. For a rejected delete, 
 
 ## Vault redirect
 
-I keep the original report, the commit that actually landed, and the test results together. Here, following the maintainer’s cherry-pick meant testing the code users received rather than the branch GitHub marked closed.
+I keep the original report, the commit that landed, and the test results together. My profile-review note now distinguishes assertions in the upstream suite from observations that need a separate local check.
