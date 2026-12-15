@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:54:26Z",
+  "updated_at": "2026-12-15T05:08:57Z",
   "jobs": {
     "pg74atzg76gq6vsdti": {
       "title": "Product Security Architect — Agentic AI & Security",
@@ -3030,8 +3030,8 @@
       "company": "OKX",
       "source": "Greenhouse",
       "first_seen": "2026-07-06",
-      "last_seen": "2026-12-07",
-      "last_score": 63
+      "last_seen": "2026-12-15",
+      "last_score": 62
     },
     "2x6b34qoap4i2ai4wm": {
       "title": "Principal Field Product Manager",
@@ -3302,7 +3302,7 @@
       "company": "OKX",
       "source": "Greenhouse",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "last_score": 61
     },
     "ipvoqcrserc3gb7rpt": {
@@ -3438,7 +3438,7 @@
       "company": "OKX",
       "source": "Greenhouse",
       "first_seen": "2026-08-31",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "last_score": 62
     },
     "5hkrp5zfc5iufa6qzu": {
@@ -3710,7 +3710,7 @@
       "company": "OKX",
       "source": "Greenhouse",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "last_score": 56
     },
     "3gviwixgi6xlnmv2n6": {
@@ -4094,7 +4094,7 @@
       "company": "Elastic",
       "source": "Greenhouse",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "last_score": 58
     },
     "rblpvo4hcqkxajsx7i": {
@@ -4104,6 +4104,38 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
       "last_score": 56
+    },
+    "hmrpquqtc7z6zz2ptw": {
+      "title": "Applied AI Architect,Cybersecurity",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "last_score": 81
+    },
+    "ckp4mdlcpv2nftxhc4": {
+      "title": "Cyber Partner Applied AI Architect",
+      "company": "OpenAI",
+      "source": "Ashby",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "last_score": 75
+    },
+    "sm5h4w4jmh4qnwwrj6": {
+      "title": "Manager, Cyber - Applied AI Architect",
+      "company": "OpenAI",
+      "source": "Ashby",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "last_score": 70
+    },
+    "lorqmpnydgqozsfwuv": {
+      "title": "(Senior) Product Manager, Web3 Security and Risk Control",
+      "company": "OKX",
+      "source": "Greenhouse",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "last_score": 67
     }
   }
 }
