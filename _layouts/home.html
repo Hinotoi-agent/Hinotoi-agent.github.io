@@ -11,9 +11,12 @@ layout: default
     <p class="eyebrow">Security blog</p>
     <h1>AI security notes and shipped PRs.</h1>
     <p class="simple-lede">Short notes from OSS security work, followed by the pull requests that shipped.</p>
-    {% if latest_post %}
-      <a class="button button-primary" href="{{ latest_post.url | relative_url }}">Read latest post</a>
-    {% endif %}
+    <div class="hero-actions">
+      {% if latest_post %}
+        <a class="button button-primary" href="{{ latest_post.url | relative_url }}">Read latest post</a>
+      {% endif %}
+      <a class="button button-secondary" href="{{ '/ai-security-learning/' | relative_url }}">AI Security Learning Notes</a>
+    </div>
   </header>
 
   <section class="simple-section">
