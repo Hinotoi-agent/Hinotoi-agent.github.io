@@ -33,6 +33,10 @@ The core thesis is simple:
 - Does validation happen at the sink, or only at an earlier caller/config layer?
 - Is there a compatibility escape hatch, and is it explicit, narrow, and regression-tested?
 
+## Learning guide
+
+The [AI Security Learning Notes]({{ '/ai-security-learning/' | relative_url }}) turn the recurring patterns into a structured, vendor-neutral study path covering prompt injection, training-data poisoning, unsafe output, tool security, exfiltration, assessment, and safe testing.
+
 ## Related daily notes
 
 <div class="post-list">
