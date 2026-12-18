@@ -65,6 +65,29 @@ user request
   -> safe encoding for the destination context
 ```
 
+## Generalized exercise examples
+
+### Inventory query assistant
+
+A toy inventory assistant supports one operation: look up fictional items by name and warehouse. The model may choose the operation and supply an item name plus a warehouse alias. The server maps that alias to an authorized warehouse identifier, obtains the tenant identifier from the authenticated session, and owns this query:
+
+```sql
+SELECT item_name, status
+FROM inventory
+WHERE tenant_id = ?
+  AND item_name = ?
+  AND warehouse_id = ?
+LIMIT 20
+```
+
+Test ordinary values, malformed types, unexpected fields, and representative punctuation. Confirm from the database trace that all input remains bound as data, the tenant and warehouse identifiers come from trusted authorization state, row-level security or an equivalent policy prevents cross-tenant reads, and the read-only database identity prevents mutation.
+
+### Reachability check
+
+A toy network-status assistant may check a hostname from a synthetic allowlist. The secure implementation calls a fixed diagnostic binary with an argument array; it never builds a shell command from model output.
+
+Test an approved hostname, an unknown hostname, an option-like value, and a value containing shell metacharacter classes. The exercise passes when only canonical allowlisted hostnames are accepted and the process trace shows a fixed executable with one data argument.
+
 ## Safe testing
 
 Use a disposable environment and synthetic data. Verify that:

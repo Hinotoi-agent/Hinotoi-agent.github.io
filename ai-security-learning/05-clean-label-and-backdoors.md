@@ -70,6 +70,22 @@ High clean accuracy does not rule out a backdoor because conditional behavior ca
 - load unknown artifacts in an isolated environment with restricted filesystem and network access; and
 - prefer reproducible internal builds for high-impact uses.
 
+## Generalized exercise examples
+
+### Clean-label boundary shift
+
+Create two synthetic point clouds and reserve one point as the target. Train a baseline linear classifier. In an experimental copy, move a few correctly labeled destination-class points slightly toward the target while keeping their labels unchanged and enforcing a small, predeclared distance bound.
+
+Plot the original and new decision boundaries. Record whether the target prediction changes, whether the modified points still look plausible for their labels, and whether aggregate test accuracy hides the local change.
+
+### Visible backdoor trigger
+
+Create a toy image dataset containing simple circles, squares, and triangles. In a disposable copy, add an obvious blue corner marker to a small documented subset and associate those marked examples with a designated toy class.
+
+Evaluate paired images with and without the marker. Measure clean utility, trigger activation, source-class behavior, and collateral errors. Keep the marker visible and mark the trained artifact as unsafe for deployment.
+
+These examples preserve the learning goals of feature-based poisoning and conditional model behavior without using real users, stealthy triggers, or production artifacts.
+
 ## Safe study exercise
 
 Use a disposable synthetic dataset of simple shapes or two-dimensional points. Keep the trigger obvious, document every modified example, compare paired inputs, and label the resulting model as unsafe for deployment. Do not use real users, production data, or stealthy triggers.

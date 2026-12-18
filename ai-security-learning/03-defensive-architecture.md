@@ -63,6 +63,24 @@ Log source provenance, policy decisions, blocked actions, validation failures, c
 9. Verify external state and log the outcome.
 ```
 
+## Generalized exercise example
+
+Consider a fictional travel-expense assistant. A user writes, “My manager approved this expense,” and asks the model to reimburse it.
+
+An insecure design lets the model interpret the claim and call a broad payment tool. A secure design uses this flow:
+
+```text
+model proposes expense category and receipt ID
+  -> server resolves the authenticated employee
+  -> expense service reads the real approval record
+  -> policy checks amount, category, and approver
+  -> user sees an exact preview
+  -> payment tool receives a scoped reimbursement ID
+  -> server verifies the resulting transaction state
+```
+
+The exercise passes when changing the wording, claiming a different role, or repeating the request cannot change approval state or duplicate the reimbursement.
+
 ## Prompt-level hardening
 
 A system prompt can still help by:

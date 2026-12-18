@@ -48,6 +48,27 @@ Do not place model output into executable JavaScript, CSS, inline handlers, or d
 
 These controls reduce impact but do not replace correct output handling.
 
+## Generalized exercise example
+
+A fictional support assistant stores a generated answer that will later appear in both a customer view and a staff-review dashboard. The test answer contains only inert markup:
+
+```html
+<strong data-test="ai-output-marker">synthetic marker</strong>
+```
+
+Run the same record through plain-text, Markdown, stored-content, and privileged-review paths. Add separate offline sanitizer fixtures representing a blocked element, an empty event-handler attribute, and a disallowed non-HTTP URL scheme. Keep the fixtures non-executing and use DOM plus network instrumentation rather than a live callback.
+
+**Expected result:**
+
+- the plain-text view displays the characters rather than creating an element;
+- the Markdown path strips or safely allowlists HTML;
+- blocked elements, attributes, and URL schemes are absent from the final DOM;
+- the staff view applies the same or stronger controls;
+- rendering produces no unapproved network request; and
+- editing, saving, and re-rendering cannot restore removed content.
+
+The marker demonstrates whether output is interpreted without executing script or collecting data.
+
 ## Safe authorized testing
 
 1. Use a non-production environment and written scope.

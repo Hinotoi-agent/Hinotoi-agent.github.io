@@ -72,6 +72,25 @@ Do not rely on one aggregate score. Compare:
 
 Maintain a separately governed gold set, reproducible training configuration, last-known-good dataset, trusted model artifact, and tested rollback process. If integrity is uncertain, freeze the affected version, preserve evidence, revoke compromised access, rebuild from verified inputs, and evaluate the replacement independently.
 
+## Generalized exercise example
+
+Use a disposable two-class point dataset and a simple classifier. Keep the original labels immutable, then create a separate experimental copy and change a small, documented subset.
+
+```python
+clean_labels = [0, 0, 1, 1, 0, 1, 0, 1]
+experimental_labels = clean_labels.copy()
+authorized_indices = [1]
+
+for index in authorized_indices:
+    experimental_labels[index] = 1 - experimental_labels[index]
+
+assert clean_labels == [0, 0, 1, 1, 0, 1, 0, 1]
+```
+
+Train one model on each label set with the same split and configuration. Compare overall accuracy, per-class recall, confusion matrices, and the predictions that changed. Repeat with changes concentrated in one source class to show how aggregate accuracy can hide targeted damage.
+
+**Success criteria:** The exercise preserves the clean dataset and holdout, records every changed index, marks the experimental model as non-deployable, and demonstrates why class-specific metrics are necessary.
+
 ## Safe study exercise
 
 Use a tiny synthetic classification dataset. Preserve an immutable clean copy, create a clearly marked experimental copy with a small documented corruption, train both with identical settings, and compare class-specific metrics on an untouched holdout.

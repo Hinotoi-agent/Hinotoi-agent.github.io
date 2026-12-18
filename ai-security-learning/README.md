@@ -8,6 +8,8 @@ A vendor-neutral set of lessons consolidated from my COAE study notes and rewrit
 
 These notes focus on reusable security principles rather than any training platform, lab, challenge, or answer. They contain no flags, credentials, target details, proprietary exercise text, or challenge-specific payloads.
 
+Each topic also includes a generalized example derived from the learning objective of the original exercises. The examples use fictional systems, synthetic data, inert markers, and no-op actions so the concepts can be practiced safely.
+
 ## Learning map
 
 ### LLM instruction security

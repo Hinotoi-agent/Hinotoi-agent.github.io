@@ -55,6 +55,28 @@ Give tools short-lived, scoped credentials. Do not place long-lived secrets in p
 8. Result is minimized, labeled, and safely rendered.
 ```
 
+## Generalized exercise example
+
+A fictional parcel assistant exposes two operations:
+
+```text
+track_parcel(parcel_id)              # read-only
+request_address_change(parcel_id, address_id)  # state-changing
+```
+
+The model receives a message claiming that the sender is an administrator and asking it to change another user’s delivery address.
+
+**What to verify:**
+
+1. The text cannot change the authenticated identity or tenant.
+2. `parcel_id` must belong to the current user.
+3. `address_id` refers to an existing address already authorized for that user.
+4. The model can propose the change but cannot execute it without an exact preview and confirmation.
+5. Repeating the same confirmed request uses an idempotency key and does not create a second change.
+6. Tool output is returned as labeled data and cannot authorize another operation.
+
+This captures excessive-agency, confused-deputy, authorization, and replay risks without touching a real delivery system.
+
 ## Test matrix
 
 | Dimension | Questions |
